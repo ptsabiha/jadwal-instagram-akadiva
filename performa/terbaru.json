@@ -1,12 +1,75 @@
 {
-  "diambil": "2026-11-28T07:03:49+07:00",
+  "diambil": "2026-11-29T05:30:47+07:00",
   "akun": "akadiva.app",
   "pengikut": 8,
   "mengikuti": 19,
-  "jumlah_postingan": 31,
+  "jumlah_postingan": 28,
   "izin_insights": true,
   "catatan": "",
   "media": [
+    {
+      "id": "18108376871627625",
+      "media_type": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "permalink": "https://www.instagram.com/p/DgSNKvXkdWj/",
+      "timestamp": "2026-11-28T12:00:49+0000",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption_awal": "Seorang wali murid menerima kuitansi SPP dengan nama bulan yang dicoret dan diganti. Bendahara menulisnya terburu-buru d",
+      "panjang_caption": 550,
+      "insights": {
+        "reach": 2,
+        "views": 2,
+        "likes": 0,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "tingkat_interaksi_persen": 0
+      }
+    },
+    {
+      "id": "18141004366631785",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DgRxqIQBlnT/",
+      "timestamp": "2026-11-28T08:01:03+0000",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption_awal": "Kontrak guru bukan sekadar tanda tangan di atas kertas.",
+      "panjang_caption": 331,
+      "insights": {
+        "reach": 5,
+        "views": 8,
+        "likes": 0,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "tingkat_interaksi_persen": 0
+      }
+    },
+    {
+      "id": "17921645547466649",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DgRIkCKgHSX/",
+      "timestamp": "2026-11-28T02:01:55+0000",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption_awal": "Supervisi kelas yang baik membina guru, bukan mencari kesalahan.",
+      "panjang_caption": 336,
+      "insights": {
+        "reach": 4,
+        "views": 3,
+        "likes": 0,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "tingkat_interaksi_persen": 0
+      }
+    },
     {
       "id": "18350760340259023",
       "media_type": "CAROUSEL_ALBUM",
@@ -18,13 +81,14 @@
       "caption_awal": "Dua hari sebelum rapat pengurus, sekretaris menanyakan laporan semester. Laporan SD berupa file Word, SMP file Excel, TK",
       "panjang_caption": 556,
       "insights": {
-        "reach": 0,
-        "views": 0,
+        "reach": 2,
+        "views": 3,
         "likes": 0,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "total_interactions": 0
+        "total_interactions": 0,
+        "tingkat_interaksi_persen": 0
       }
     },
     {
@@ -38,8 +102,8 @@
       "caption_awal": "Sekolah dikenal bukan karena spanduk besar, tapi karena cerita yang baik.",
       "panjang_caption": 368,
       "insights": {
-        "reach": 2,
-        "views": 3,
+        "reach": 3,
+        "views": 4,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -60,7 +124,7 @@
       "panjang_caption": 594,
       "insights": {
         "reach": 2,
-        "views": 3,
+        "views": 4,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -80,8 +144,8 @@
       "caption_awal": "Guru tidak kewalahan bukan karena kerja lebih lama, tapi karena pembagian yang tepat.",
       "panjang_caption": 330,
       "insights": {
-        "reach": 4,
-        "views": 8,
+        "reach": 12,
+        "views": 16,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -122,8 +186,8 @@
       "caption_awal": "Mutu sekolah bukan soal gedung megah, tapi soal kebiasaan.",
       "panjang_caption": 340,
       "insights": {
-        "reach": 4,
-        "views": 4,
+        "reach": 6,
+        "views": 6,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -1005,7 +1069,7 @@
       "panjang_caption": 407,
       "insights": {
         "reach": 150,
-        "views": 243,
+        "views": 244,
         "likes": 8,
         "comments": 0,
         "saved": 1,
