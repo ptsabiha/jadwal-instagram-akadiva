@@ -6,6 +6,8 @@
 set -e
 REEL=$(cd "$1" && pwd)
 HERE=$(cd "$(dirname "$0")" && pwd); TPL="$HERE/cetakan"; KERJA="$TPL/_kerja"
+# naskah gaya "Tanya Cepat" (sejak 29 Nov 2026) punya pembuatnya sendiri
+if grep -qE '"format"[[:space:]]*:[[:space:]]*"cepat"' "$REEL/konten.json"; then exec sh "$HERE/buat-reel-cepat.sh" "$REEL"; fi
 REPO=$(cd "$HERE/.." && pwd)
 case "$(uname -s)" in MINGW*|MSYS*|CYGWIN*)
   LIB=${LIB:-/c/Users/HEGARMANAH/lemo-opuscar}
