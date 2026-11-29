@@ -1,0 +1,6 @@
+== reel (Tanya Cepat)
+konten ok (Tanya Cepat): Jam 9 Malam Grup Wali Murid Mulai Ramai | 5 adegan, 49 kata
+events 9 dur 28.717 → D:/PT SABIHA-Ammar/2 Akadiva/Jadwal Instagram Akadiva/pembuat-reels/_reels/cetakan-cepat/_kerja/events.json
+mix 28.72s, 5 kalimat, 4 ketukan
+durasi 28.733333s, 2 MB, frame hitam: 0, suara -14.4 LUFS
+SIAP: /tmp/claude/f931cf6e7ec45b9e/614f3c19-77ac-4ffe-8f21-233890098f6d/scratchpad/uji-chat/reel/reel.mp4

@@ -1,0 +1,19 @@
+1
+00:00:00,200 --> 00:00:04,518
+Jujur, siapa yang paling sering pulang terakhir di sekolah?
+
+2
+00:00:04,918 --> 00:00:08,584
+Operator, bendahara, atau kepala sekolah?
+
+3
+00:00:09,584 --> 00:00:13,040
+Kalau jawabanmu operator, kamu tidak sendirian.
+
+4
+00:00:13,440 --> 00:00:19,335
+Data siswa, Dapodik, laporan, semuanya menumpuk di satu meja.
+
+5
+00:00:19,735 --> 00:00:27,405
+Jawab di komentar ya, A, B, atau C? Tandai teman yang paling sering pulang terakhir.

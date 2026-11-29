@@ -1,0 +1,52 @@
+{
+ "format": "cepat",
+ "judul": "Siapa Paling Sering Pulang Terakhir di Sekolah",
+ "tema": "sdm sekolah",
+ "kait": "B",
+ "latar": "wanita-hijab-komputer.jpg",
+ "latar_x": 0.12,
+ "adegan": [
+  {
+   "id": "n1",
+   "jenis": "kait",
+   "layar": "Siapa yang\npaling sering\n*pulang terakhir*\ndi sekolah?",
+   "text": "Jujur, siapa yang paling sering pulang terakhir di sekolah?",
+   "say_ridwan": "Jujur, siapa yang paling sering, pulang terakhir di sekolah?"
+  },
+  {
+   "id": "n2",
+   "jenis": "pilihan",
+   "layar": "Pilih satu",
+   "pilihan": [
+    "Operator sekolah",
+    "Bendahara",
+    "Kepala sekolah"
+   ],
+   "text": "Operator, bendahara, atau kepala sekolah?",
+   "say_ridwan": "Operator, bendahara, atau kepala sekolah?"
+  },
+  {
+   "id": "n3",
+   "jenis": "poin",
+   "layar": "Kalau jawabanmu\n*operator*,",
+   "text": "Kalau jawabanmu operator, kamu tidak sendirian.",
+   "say_ridwan": "Kalau jawabanmu operator, kamu tidak sendirian."
+  },
+  {
+   "id": "n4",
+   "jenis": "poin",
+   "layar": "Data siswa,\nDapodik, laporan,\nsemua *menumpuk*\ndi satu meja",
+   "text": "Data siswa, Dapodik, laporan, semuanya menumpuk di satu meja.",
+   "say_ridwan": "Data siswa, Dapodik, laporan, semuanya menumpuk, di satu meja."
+  },
+  {
+   "id": "n5",
+   "jenis": "tutup",
+   "layar": "Jawab di komentar\n*A, B, atau C?*",
+   "text": "Jawab di komentar ya, A, B, atau C? Tandai teman yang paling sering pulang terakhir.",
+   "say_ridwan": "Jawab di komentar ya. A, B, atau C? Tandai teman, yang paling sering pulang terakhir."
+  }
+ ],
+ "caption": "Operator sekolah, bendahara, atau kepala sekolah: siapa yang paling sering pulang terakhir?\n\nJawab A, B, atau C di komentar. Tandai teman yang paling sering pulang terakhir.\n\nAkadiva bantu sekolah merapikan data dan laporan supaya pekerjaan tidak menumpuk di satu meja. Link di bio.\n\n#operatorsekolah #bendaharasekolah #kepalasekolah #tenagakependidikan #akadiva",
+ "gaya": "tanya-foto"
+}

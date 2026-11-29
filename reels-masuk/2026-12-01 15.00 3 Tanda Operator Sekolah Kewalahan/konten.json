@@ -1,0 +1,48 @@
+{
+ "format": "cepat",
+ "gaya": "daftar-animasi",
+ "judul": "3 Tanda Operator Sekolah Kewalahan",
+ "tema": "sdm sekolah",
+ "kait": "C",
+ "adegan": [
+  {
+   "id": "n1",
+   "jenis": "kait",
+   "layar": "*3 tanda*\noperator sekolah\nsudah kewalahan",
+   "text": "Tiga tanda operator sekolah sudah kewalahan. Nomor tiga paling sering.",
+   "say_ridwan": "Tiga tanda, operator sekolah sudah kewalahan. Nomor tiga, paling sering."
+  },
+  {
+   "id": "n2",
+   "jenis": "poin",
+   "nomor": "1",
+   "layar": "Semua data\nditanya *ke dia*",
+   "text": "Satu. Semua data ditanya ke dia, dari kepala sekolah sampai wali murid.",
+   "say_ridwan": "Satu. Semua data ditanya ke dia, dari kepala sekolah, sampai wali murid."
+  },
+  {
+   "id": "n3",
+   "jenis": "poin",
+   "nomor": "2",
+   "layar": "Laptopnya\n*tidak boleh*\ndipinjam",
+   "text": "Dua. Laptopnya tidak boleh dipinjam, karena semua file ada di sana.",
+   "say_ridwan": "Dua. Laptopnya, tidak boleh dipinjam, karena semua file, ada di sana."
+  },
+  {
+   "id": "n4",
+   "jenis": "poin",
+   "nomor": "3",
+   "layar": "Cuti pun\ntetap *ditelepon*",
+   "text": "Tiga. Sedang cuti pun, tetap ditelepon.",
+   "say_ridwan": "Tiga. Sedang cuti pun, tetap ditelepon."
+  },
+  {
+   "id": "n5",
+   "jenis": "tutup",
+   "layar": "Tandai *teman\noperator* di\nkomentar",
+   "text": "Tandai teman operator sekolahmu di komentar. Dia pasti mengerti.",
+   "say_ridwan": "Tandai teman, operator sekolahmu, di komentar. Dia pasti mengerti."
+  }
+ ],
+ "caption": "Operator sekolah: 3 tanda sudah kewalahan.\n\n1. Semua data ditanya ke dia\n2. Laptopnya tidak boleh dipinjam\n3. Cuti pun tetap ditelepon\n\nNomor berapa yang paling sering terjadi di sekolah Bapak/Ibu? Tandai operator sekolahmu di komentar.\n\nAkadiva bantu data sekolah tersimpan di satu tempat, tidak hanya di satu laptop. Link di bio.\n\n#operatorsekolah #tenagakependidikan #dapodik #administrasisekolah #akadiva"
+}

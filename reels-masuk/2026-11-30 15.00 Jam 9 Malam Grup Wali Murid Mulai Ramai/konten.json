@@ -1,0 +1,19 @@
+{
+ "format": "cepat",
+ "gaya": "chat-wa",
+ "judul": "Jam 9 Malam Grup Wali Murid Mulai Ramai",
+ "tema": "administrasi sekolah",
+ "kait": "D",
+ "adegan": [
+  {"id": "n1", "jenis": "kait", "layar": "POV: jam *9 malam*,\ngrup wali murid\nmulai ramai", "text": "Jam sembilan malam. Grup wali murid mulai ramai.", "say_ridwan": "Jam sembilan malam. Grup wali murid, mulai ramai."},
+  {"id": "n2", "jenis": "chat", "ruang": "Wali Murid 7B", "status": "32 anggota", "chat": [
+     {"sisi": "kiri", "dari": "Mama Rafi", "isi": "Bu, SPP bulan ini sudah saya transfer kemarin ya"},
+     {"sisi": "kiri", "dari": "Papa Nisa", "isi": "Bu, kok di catatan anak saya masih *belum lunas*?"},
+     {"sisi": "kanan", "dari": "Wali kelas", "isi": "Sebentar ya Pak, saya tanyakan dulu ke bendahara"}
+   ], "text": "Satu tanya SPP. Satu lagi bilang masih belum lunas. Wali kelas pun harus bertanya ke bendahara.", "say_ridwan": "Satu tanya SPP. Satu lagi bilang, masih belum lunas. Wali kelas pun, harus bertanya ke bendahara."},
+  {"id": "n3", "jenis": "poin", "layar": "Masalahnya bukan\ndi *wali kelas*", "text": "Masalahnya bukan di wali kelas.", "say_ridwan": "Masalahnya, bukan di wali kelas."},
+  {"id": "n4", "jenis": "poin", "layar": "Datanya\n*tidak di satu\ntempat*", "text": "Masalahnya, data pembayaran tidak ada di satu tempat yang bisa dilihat semua.", "say_ridwan": "Masalahnya, data pembayaran, tidak ada di satu tempat, yang bisa dilihat semua."},
+  {"id": "n5", "jenis": "tutup", "layar": "Sekolahmu pernah\n*begini?* Tulis\ndi komentar", "text": "Sekolah Bapak Ibu pernah begini? Tulis di komentar.", "say_ridwan": "Sekolah Bapak Ibu, pernah begini? Tulis di komentar."}
+ ],
+ "caption": "Administrasi SPP sekolah: kenapa grup wali murid ramai jam 9 malam?\n\nSering bukan karena wali kelasnya, tapi karena data pembayaran tersebar di banyak buku dan HP.\n\nSekolah Bapak/Ibu pernah begini? Jawab YA atau BELUM di komentar.\n\nAkadiva bantu sekolah mencatat SPP di satu tempat. Link di bio.\n\n#administrasisekolah #walimurid #bendaharasekolah #walikelas #akadiva"
+}

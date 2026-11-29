@@ -1,0 +1,6 @@
+== reel (Tanya Cepat)
+konten ok (Tanya Cepat): Siapa Paling Sering Pulang Terakhir di Sekolah | 5 adegan, 44 kata
+events 9 dur 29.005 → D:/PT SABIHA-Ammar/2 Akadiva/Jadwal Instagram Akadiva/pembuat-reels/_reels/cetakan-cepat/_kerja/events.json
+mix 29.00s, 5 kalimat, 4 ketukan
+durasi 29.000000s, 4 MB, frame hitam: 0, suara -14.1 LUFS
+SIAP: /tmp/claude/f931cf6e7ec45b9e/614f3c19-77ac-4ffe-8f21-233890098f6d/scratchpad/uji-cepat/reel/reel.mp4
