@@ -1,0 +1,19 @@
+== 2026-11-30 15.00 Menurut Kamu Siapa Penentu Arah Sekolah
+konten ok: Menurut Kamu, Siapa Penentu Arah Sekolah
+-- membuat narasi Suara Ridwan
+n1 6.727 s  skor 0.92 | Menulut Bapak Ibu siapa yang paling menentukan arah sekolah, yayasan, atau kepala sekolah?
+n2 3.563 s  skor 1.0 | Jawabannya tidak bisa salah satu saja.
+n3 3.033 s  skor 0.9 | Ara sekolah perlu ditentukan bersama.
+n4 3.851 s  skor 1.0 | penentuan arah yang sehat itu dibangun oleh empat hal.
+n5 7.678 s  skor 0.88 | Pertama, peran dibagi jelas yaitan memegang arah dan kepala sekolah memegang kegiatan harian.
+n6 5.315 s  skor 1.0 | Kedua, ada rapat berkala supaya arah sekolah dibahas bersama.
+n7 5.258 s  skor 1.0 | Ketiga, laporan dibaca supaya data jadi dasar keputusan.
+n8 4.997 s  skor 1.0 | Keempat, keputusan dicatat, lalu dijalankan dan ditinjau.
+n9 4.881 s  skor 1.0 | Empat hal inilah yang membuat arah sekolah ditentukan bersama.
+n10 4.326 s  skor 1.0 | dan saat arah jelas, seluruh sekolah bergerak searah.
+n11 7.966 s  skor 0.81 | Akadiva Bay Sabiha Edu membantu yayasan, membaca laporan persekolah supaya keputusan punya data.
+events 312 dur 66.1 → /home/runner/work/jadwal-instagram-akadiva/jadwal-instagram-akadiva/pembuat-reels/_reels/cetakan/_kerja/events.json
+readcheck ok
+stems (relative, LUFS): {'voice': np.float64(-14.2), 'chalk+fx': np.float64(-21.9)}
+durasi 66.100000s, 12 MB, frame hitam: 0, suara -14.1 LUFS
+SIAP: /home/runner/work/jadwal-instagram-akadiva/jadwal-instagram-akadiva/reels-masuk/2026-11-30 15.00 Menurut Kamu Siapa Penentu Arah Sekolah/reel.mp4
