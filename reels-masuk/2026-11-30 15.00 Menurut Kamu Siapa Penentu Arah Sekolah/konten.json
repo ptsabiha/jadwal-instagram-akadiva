@@ -1,0 +1,94 @@
+{
+ "judul": "Menurut Kamu, Siapa Penentu Arah Sekolah",
+ "tema": "kelembagaan yayasan",
+ "tanya": [
+  "Menurut",
+  "siapa penentu?"
+ ],
+ "salah": "kepsek saja",
+ "kunci": "bersama",
+ "kepala": "dibangun oleh 4 hal:",
+ "poin": [
+  [
+   "1. Peran dibagi jelas",
+   "yayasan arah, kepsek harian"
+  ],
+  [
+   "2. Ada rapat berkala",
+   "arah dibahas bersama"
+  ],
+  [
+   "3. Laporan dibaca",
+   "data jadi dasar keputusan"
+  ],
+  [
+   "4. Keputusan dicatat",
+   "dijalankan dan ditinjau"
+  ]
+ ],
+ "hasil": "sekolah searah",
+ "narasi": [
+  {
+   "id": "n1",
+   "text": "Menurut Bapak Ibu, siapa yang paling menentukan arah sekolah, yayasan atau kepala sekolah?",
+   "say_ridwan": "Menurut Bapak Ibu, siapa yang paling menentukan arah sekolah, yayasan, atau kepala sekolah?",
+   "kunci": [
+    "kepala sekolah"
+   ]
+  },
+  {
+   "id": "n2",
+   "text": "Jawabannya, tidak bisa salah satu saja.",
+   "say_ridwan": "Jawabannya, tidak bisa, salah satu saja."
+  },
+  {
+   "id": "n3",
+   "text": "Arah sekolah perlu ditentukan bersama.",
+   "say_ridwan": "Arah sekolah, perlu ditentukan bersama.",
+   "kunci": [
+    "bersama"
+   ]
+  },
+  {
+   "id": "n4",
+   "text": "Penentuan arah yang sehat itu dibangun oleh empat hal.",
+   "say_ridwan": "Penentuan arah yang sehat itu, dibangun oleh empat hal."
+  },
+  {
+   "id": "n5",
+   "text": "Pertama, peran dibagi jelas, yayasan memegang arah dan kepala sekolah memegang harian.",
+   "say_ridwan": "Pertama, peran dibagi jelas, yayasan memegang arah, dan kepala sekolah, memegang kegiatan harian."
+  },
+  {
+   "id": "n6",
+   "text": "Kedua, ada rapat berkala, supaya arah sekolah dibahas bersama.",
+   "say_ridwan": "Kedua, ada rapat berkala, supaya arah sekolah, dibahas bersama."
+  },
+  {
+   "id": "n7",
+   "text": "Ketiga, laporan dibaca, supaya data jadi dasar keputusan.",
+   "say_ridwan": "Ketiga, laporan dibaca, supaya data, jadi dasar keputusan."
+  },
+  {
+   "id": "n8",
+   "text": "Keempat, keputusan dicatat, lalu dijalankan dan ditinjau.",
+   "say_ridwan": "Keempat, keputusan dicatat, lalu dijalankan, dan ditinjau."
+  },
+  {
+   "id": "n9",
+   "text": "Empat hal inilah yang membuat arah sekolah, ditentukan bersama.",
+   "say_ridwan": "Empat hal inilah, yang membuat arah sekolah, ditentukan bersama."
+  },
+  {
+   "id": "n10",
+   "text": "Dan saat arah jelas, seluruh sekolah bergerak searah.",
+   "say_ridwan": "Dan saat arah jelas, seluruh sekolah, bergerak searah."
+  },
+  {
+   "id": "n11",
+   "text": "Akadiva by SABIHA Edu, membantu yayasan membaca laporan per sekolah, supaya keputusan punya data.",
+   "say_ridwan": "Akadiva bai Sabiha Edu, membantu yayasan, membaca laporan per sekolah, supaya keputusan, punya data."
+  }
+ ],
+ "caption": "Kelembagaan yayasan: siapa yang sebenarnya menentukan arah sekolah?\n\nBukan yayasan saja dan bukan kepala sekolah saja. Arah yang sehat dibangun dari peran yang jelas, rapat berkala, laporan yang dibaca, dan keputusan yang dicatat.\n\nSekolah Bapak Ibu lebih condong ke A (yayasan yang menentukan) atau B (kepala sekolah yang menentukan)? Tulis A atau B di komentar.\n\nAkadiva bantu yayasan membaca laporan per sekolah. Link di bio.\n\n#kelembagaanyayasan #yayasanpendidikan #pengurusyayasan #kepalasekolah #akadiva"
+}
