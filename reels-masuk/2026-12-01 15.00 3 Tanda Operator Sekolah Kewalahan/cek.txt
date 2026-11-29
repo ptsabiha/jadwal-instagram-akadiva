@@ -1,0 +1,12 @@
+== 2026-12-01 15.00 3 Tanda Operator Sekolah Kewalahan (Tanya Cepat)
+konten ok (Tanya Cepat): 3 Tanda Operator Sekolah Kewalahan | 5 adegan, 48 kata
+-- membuat narasi Suara Ridwan
+n1 5.952 s  skor 1.0 | Tiga tanda, operator sekolah sudah kewalahan.  Nomor tiga, paling sering.
+n2 5.986 s  skor 1.0 | Satu, semua data ditanya ke dia dari kepala sekolah sampai wali murid.
+n3 6.087 s  skor 0.8 | 2. Laptopnya tidak boleh dipinjam karena semua file ada disana.
+n4 3.644 s  skor 0.77 | Tiga, sedang cuti pun, tetap di telepon.
+n5 5.675 s  skor 1.0 | Tandai teman, operator sekolahmu di komentar.  Dia pasti mengerti.
+events 9 dur 30.744 → /home/runner/work/jadwal-instagram-akadiva/jadwal-instagram-akadiva/pembuat-reels/_reels/cetakan-cepat/_kerja/events.json
+mix 30.74s, 5 kalimat, 4 ketukan
+durasi 30.733333s, 2 MB, frame hitam: 0, suara -14.2 LUFS
+SIAP: /home/runner/work/jadwal-instagram-akadiva/jadwal-instagram-akadiva/reels-masuk/2026-12-01 15.00 3 Tanda Operator Sekolah Kewalahan/reel.mp4

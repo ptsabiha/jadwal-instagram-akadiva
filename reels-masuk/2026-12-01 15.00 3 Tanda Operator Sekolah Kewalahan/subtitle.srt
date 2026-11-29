@@ -1,0 +1,19 @@
+1
+00:00:00,200 --> 00:00:06,152
+Tiga tanda operator sekolah sudah kewalahan. Nomor tiga paling sering.
+
+2
+00:00:06,552 --> 00:00:12,538
+Satu. Semua data ditanya ke dia, dari kepala sekolah sampai wali murid.
+
+3
+00:00:12,938 --> 00:00:19,025
+Dua. Laptopnya tidak boleh dipinjam, karena semua file ada di sana.
+
+4
+00:00:19,425 --> 00:00:23,069
+Tiga. Sedang cuti pun, tetap ditelepon.
+
+5
+00:00:23,469 --> 00:00:29,144
+Tandai teman operator sekolahmu di komentar. Dia pasti mengerti.
