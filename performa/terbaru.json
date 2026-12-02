@@ -1,12 +1,32 @@
 {
-  "diambil": "2026-12-02T08:07:32+07:00",
+  "diambil": "2026-12-02T20:55:05+07:00",
   "akun": "akadiva.app",
   "pengikut": 10,
   "mengikuti": 21,
-  "jumlah_postingan": 30,
+  "jumlah_postingan": 31,
   "izin_insights": true,
   "catatan": "",
   "media": [
+    {
+      "id": "18654019801042274",
+      "media_type": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "permalink": "https://www.instagram.com/p/DgcgVhNEQyx/",
+      "timestamp": "2026-12-02T12:00:43+0000",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption_awal": "Pesan ke wali murid: 3 contoh kalimat siap salin untuk anak yang sering terlambat, nilainya turun, atau jarang masuk.",
+      "panjang_caption": 572,
+      "insights": {
+        "reach": 0,
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0
+      }
+    },
     {
       "id": "17968589010238768",
       "media_type": "CAROUSEL_ALBUM",
@@ -19,7 +39,7 @@
       "panjang_caption": 477,
       "insights": {
         "reach": 2,
-        "views": 3,
+        "views": 5,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -40,7 +60,7 @@
       "panjang_caption": 532,
       "insights": {
         "reach": 4,
-        "views": 9,
+        "views": 11,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -123,8 +143,8 @@
       "caption_awal": "Kontrak guru bukan sekadar tanda tangan di atas kertas.",
       "panjang_caption": 331,
       "insights": {
-        "reach": 10,
-        "views": 16,
+        "reach": 11,
+        "views": 17,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -228,7 +248,7 @@
       "caption_awal": "Guru tidak kewalahan bukan karena kerja lebih lama, tapi karena pembagian yang tepat.",
       "panjang_caption": 330,
       "insights": {
-        "reach": 14,
+        "reach": 15,
         "views": 18,
         "likes": 0,
         "comments": 0,
@@ -270,8 +290,8 @@
       "caption_awal": "Mutu sekolah bukan soal gedung megah, tapi soal kebiasaan.",
       "panjang_caption": 340,
       "insights": {
-        "reach": 9,
-        "views": 8,
+        "reach": 10,
+        "views": 9,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -354,8 +374,8 @@
       "caption_awal": "Tenaga kependidikan bukan sekadar pelengkap yang mengurus berkas. Mereka mitra guru.",
       "panjang_caption": 322,
       "insights": {
-        "reach": 9,
-        "views": 9,
+        "reach": 10,
+        "views": 10,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -417,8 +437,8 @@
       "caption_awal": "Sehari sebelum rapat evaluasi akhir tahun, ketua pengurus bertanya apakah rekap tiga sekolah sudah siap. Kepala sekolah ",
       "panjang_caption": 658,
       "insights": {
-        "reach": 4,
-        "views": 12,
+        "reach": 5,
+        "views": 16,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -1089,14 +1109,14 @@
       "caption_awal": "Yayasan naik kelas part 2 #yayasanpendidikan",
       "panjang_caption": 44,
       "insights": {
-        "reach": 8,
-        "views": 22,
+        "reach": 9,
+        "views": 26,
         "likes": 3,
         "comments": 0,
         "saved": 0,
         "shares": 0,
         "total_interactions": 3,
-        "tingkat_interaksi_persen": 37.5
+        "tingkat_interaksi_persen": 33.33
       }
     },
     {
@@ -1110,14 +1130,14 @@
       "caption_awal": "Pondasi yayasan naik kelas part 1 #yayasanpendidikan",
       "panjang_caption": 52,
       "insights": {
-        "reach": 125,
-        "views": 152,
+        "reach": 126,
+        "views": 155,
         "likes": 6,
         "comments": 0,
         "saved": 0,
         "shares": 0,
         "total_interactions": 6,
-        "tingkat_interaksi_persen": 4.8
+        "tingkat_interaksi_persen": 4.76
       }
     },
     {
@@ -1258,7 +1278,7 @@
       "panjang_caption": 400,
       "insights": {
         "reach": 303,
-        "views": 524,
+        "views": 527,
         "likes": 7,
         "comments": 0,
         "saved": 0,
