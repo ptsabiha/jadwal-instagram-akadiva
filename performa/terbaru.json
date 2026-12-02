@@ -1,12 +1,33 @@
 {
-  "diambil": "2026-12-01T13:54:44+07:00",
+  "diambil": "2026-12-02T08:07:32+07:00",
   "akun": "akadiva.app",
   "pengikut": 10,
   "mengikuti": 21,
-  "jumlah_postingan": 29,
+  "jumlah_postingan": 30,
   "izin_insights": true,
   "catatan": "",
   "media": [
+    {
+      "id": "17968589010238768",
+      "media_type": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "permalink": "https://www.instagram.com/p/DgZ7iirIMBm/",
+      "timestamp": "2026-12-01T12:00:42+0000",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption_awal": "Operator sekolah, bendahara, kepala sekolah, dan wali kelas: siapa yang paling sering pulang terakhir?",
+      "panjang_caption": 477,
+      "insights": {
+        "reach": 2,
+        "views": 3,
+        "likes": 0,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "tingkat_interaksi_persen": 0
+      }
+    },
     {
       "id": "18231325909335185",
       "media_type": "CAROUSEL_ALBUM",
@@ -18,8 +39,8 @@
       "caption_awal": "Notulen rapat pengurus yayasan: format 6 bagian yang bisa langsung dipakai.",
       "panjang_caption": 532,
       "insights": {
-        "reach": 2,
-        "views": 4,
+        "reach": 4,
+        "views": 9,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -39,8 +60,8 @@
       "caption_awal": "Di meja guru BK ada catatan konseling di buku, dan pengingat tindak lanjut tertempel di kertas kecil. Siswa yang butuh d",
       "panjang_caption": 539,
       "insights": {
-        "reach": 5,
-        "views": 16,
+        "reach": 6,
+        "views": 18,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -60,14 +81,14 @@
       "caption_awal": "Kepsek pulang paling akhir bukan karena kerjanya lambat. Urusannya yang tercecer 📂",
       "panjang_caption": 669,
       "insights": {
-        "reach": 182,
-        "views": 216,
+        "reach": 184,
+        "views": 219,
         "likes": 5,
         "comments": 0,
         "saved": 0,
         "shares": 0,
         "total_interactions": 7,
-        "tingkat_interaksi_persen": 3.85
+        "tingkat_interaksi_persen": 3.8
       }
     },
     {
@@ -81,8 +102,8 @@
       "caption_awal": "Seorang wali murid menerima kuitansi SPP dengan nama bulan yang dicoret dan diganti. Bendahara menulisnya terburu-buru d",
       "panjang_caption": 550,
       "insights": {
-        "reach": 7,
-        "views": 21,
+        "reach": 8,
+        "views": 22,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -102,8 +123,8 @@
       "caption_awal": "Kontrak guru bukan sekadar tanda tangan di atas kertas.",
       "panjang_caption": 331,
       "insights": {
-        "reach": 9,
-        "views": 15,
+        "reach": 10,
+        "views": 16,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -123,8 +144,8 @@
       "caption_awal": "Supervisi kelas yang baik membina guru, bukan mencari kesalahan.",
       "panjang_caption": 336,
       "insights": {
-        "reach": 17,
-        "views": 17,
+        "reach": 18,
+        "views": 18,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -144,8 +165,8 @@
       "caption_awal": "Dua hari sebelum rapat pengurus, sekretaris menanyakan laporan semester. Laporan SD berupa file Word, SMP file Excel, TK",
       "panjang_caption": 556,
       "insights": {
-        "reach": 6,
-        "views": 11,
+        "reach": 7,
+        "views": 12,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -165,8 +186,8 @@
       "caption_awal": "Sekolah dikenal bukan karena spanduk besar, tapi karena cerita yang baik.",
       "panjang_caption": 368,
       "insights": {
-        "reach": 3,
-        "views": 4,
+        "reach": 4,
+        "views": 5,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -186,8 +207,8 @@
       "caption_awal": "Jumat sore, dua wali kelas saling bertanya berapa kali seorang siswa sakit bulan lalu. Dua-duanya masih menghitung dari ",
       "panjang_caption": 594,
       "insights": {
-        "reach": 3,
-        "views": 6,
+        "reach": 4,
+        "views": 7,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -207,8 +228,8 @@
       "caption_awal": "Guru tidak kewalahan bukan karena kerja lebih lama, tapi karena pembagian yang tepat.",
       "panjang_caption": 330,
       "insights": {
-        "reach": 13,
-        "views": 17,
+        "reach": 14,
+        "views": 18,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -228,8 +249,8 @@
       "caption_awal": "Pukul 10.15, seorang wali murid bertanya tanggal berapa saja anaknya tercatat terlambat. Wali kelas menjawab, sebentar B",
       "panjang_caption": 635,
       "insights": {
-        "reach": 3,
-        "views": 7,
+        "reach": 4,
+        "views": 8,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -249,8 +270,8 @@
       "caption_awal": "Mutu sekolah bukan soal gedung megah, tapi soal kebiasaan.",
       "panjang_caption": 340,
       "insights": {
-        "reach": 8,
-        "views": 7,
+        "reach": 9,
+        "views": 8,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -291,8 +312,8 @@
       "caption_awal": "Rapor tepat waktu bukan soal ngebut di akhir, tapi soal jadwal.",
       "panjang_caption": 414,
       "insights": {
-        "reach": 7,
-        "views": 9,
+        "reach": 8,
+        "views": 10,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -333,8 +354,8 @@
       "caption_awal": "Tenaga kependidikan bukan sekadar pelengkap yang mengurus berkas. Mereka mitra guru.",
       "panjang_caption": 322,
       "insights": {
-        "reach": 8,
-        "views": 8,
+        "reach": 9,
+        "views": 9,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -375,8 +396,8 @@
       "caption_awal": "Evaluasi akhir semester yang berguna bukan cuma melihat nilai, tapi berujung pada tindakan.",
       "panjang_caption": 357,
       "insights": {
-        "reach": 7,
-        "views": 7,
+        "reach": 8,
+        "views": 8,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -417,8 +438,8 @@
       "caption_awal": "Media sosial sekolah yang dilirik bukan yang posting tiap jam, tapi yang konsisten.",
       "panjang_caption": 347,
       "insights": {
-        "reach": 3,
-        "views": 7,
+        "reach": 4,
+        "views": 8,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -459,14 +480,14 @@
       "caption_awal": "Hari Guru bukan hanya soal bunga dan ucapan, tapi soal guru yang merasa dihargai sepanjang tahun.",
       "panjang_caption": 366,
       "insights": {
-        "reach": 4,
-        "views": 6,
+        "reach": 5,
+        "views": 7,
         "likes": 1,
         "comments": 0,
         "saved": 0,
         "shares": 0,
         "total_interactions": 1,
-        "tingkat_interaksi_persen": 25
+        "tingkat_interaksi_persen": 20
       }
     },
     {
@@ -501,8 +522,8 @@
       "caption_awal": "Kalender sekolah yang rapi bukan yang paling penuh agenda, tapi yang ditaati.",
       "panjang_caption": 349,
       "insights": {
-        "reach": 5,
-        "views": 7,
+        "reach": 6,
+        "views": 8,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -916,19 +937,19 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DgAIsuWmqu0/",
       "timestamp": "2026-11-21T11:35:55+0000",
-      "like_count": 5,
+      "like_count": 6,
       "comments_count": 0,
       "caption_awal": "Yayasan yang baik itu gedungnya megah? Belum tentu.",
       "panjang_caption": 806,
       "insights": {
-        "reach": 103,
-        "views": 115,
-        "likes": 5,
+        "reach": 104,
+        "views": 119,
+        "likes": 6,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "total_interactions": 5,
-        "tingkat_interaksi_persen": 4.85
+        "total_interactions": 6,
+        "tingkat_interaksi_persen": 5.77
       }
     },
     {
@@ -1068,14 +1089,14 @@
       "caption_awal": "Yayasan naik kelas part 2 #yayasanpendidikan",
       "panjang_caption": 44,
       "insights": {
-        "reach": 7,
-        "views": 21,
+        "reach": 8,
+        "views": 22,
         "likes": 3,
         "comments": 0,
         "saved": 0,
         "shares": 0,
         "total_interactions": 3,
-        "tingkat_interaksi_persen": 42.86
+        "tingkat_interaksi_persen": 37.5
       }
     },
     {
@@ -1089,14 +1110,14 @@
       "caption_awal": "Pondasi yayasan naik kelas part 1 #yayasanpendidikan",
       "panjang_caption": 52,
       "insights": {
-        "reach": 124,
-        "views": 150,
+        "reach": 125,
+        "views": 152,
         "likes": 6,
         "comments": 0,
         "saved": 0,
         "shares": 0,
         "total_interactions": 6,
-        "tingkat_interaksi_persen": 4.84
+        "tingkat_interaksi_persen": 4.8
       }
     },
     {
@@ -1131,14 +1152,14 @@
       "caption_awal": "Katanya, kepala sekolah lebih mikirin sekolah dibanding urusan pribadinya. 🏫",
       "panjang_caption": 407,
       "insights": {
-        "reach": 150,
-        "views": 245,
+        "reach": 151,
+        "views": 247,
         "likes": 8,
         "comments": 0,
         "saved": 1,
         "shares": 0,
         "total_interactions": 12,
-        "tingkat_interaksi_persen": 8
+        "tingkat_interaksi_persen": 7.95
       }
     },
     {
@@ -1215,14 +1236,14 @@
       "caption_awal": "Bapak/Ibu, masih catat pembayaran SPP satu per satu di buku? 📒",
       "panjang_caption": 487,
       "insights": {
-        "reach": 29,
-        "views": 58,
+        "reach": 30,
+        "views": 59,
         "likes": 3,
         "comments": 0,
         "saved": 0,
         "shares": 0,
         "total_interactions": 3,
-        "tingkat_interaksi_persen": 10.34
+        "tingkat_interaksi_persen": 10
       }
     },
     {
