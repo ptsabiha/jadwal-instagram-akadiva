@@ -1,5 +1,5 @@
 {
-  "diambil": "2026-12-02T20:55:05+07:00",
+  "diambil": "2026-12-03T08:06:43+07:00",
   "akun": "akadiva.app",
   "pengikut": 10,
   "mengikuti": 21,
@@ -18,13 +18,14 @@
       "caption_awal": "Pesan ke wali murid: 3 contoh kalimat siap salin untuk anak yang sering terlambat, nilainya turun, atau jarang masuk.",
       "panjang_caption": 572,
       "insights": {
-        "reach": 0,
-        "views": 0,
+        "reach": 1,
+        "views": 1,
         "likes": 0,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "total_interactions": 0
+        "total_interactions": 0,
+        "tingkat_interaksi_persen": 0
       }
     },
     {
@@ -39,7 +40,7 @@
       "panjang_caption": 477,
       "insights": {
         "reach": 2,
-        "views": 5,
+        "views": 6,
         "likes": 0,
         "comments": 0,
         "saved": 0,
