@@ -1,0 +1,500 @@
+{
+  "tanggal": "2026-12-03",
+  "dibuat": "2026-12-03T08:10:00+07:00",
+  "ringkasan": "Pengikut tetap 10. Dalam 24 jam terakhir jangkauan baru hampir nol (1 orang) dan belum ada komentar, simpan, atau bagikan. Tiga carousel terbaru (notulen 4, POV 2, contoh pesan 1 baru 13 jam) makin kecil; hanya reels buatan tim 29 Nov yang menembus (184). Carousel besok memakai kait C (kesalahan umum) dengan bahan keseharian wali kelas.",
+  "angka": {
+    "pengikut": 10,
+    "pengikut_kemarin": 10,
+    "jangkauan_7hari": 321,
+    "jangkauan_7hari_sebelumnya": 355,
+    "interaksi_7hari": 5,
+    "median_jangkauan_14hari": 5
+  },
+  "jangkauan_harian": [
+    {
+      "tanggal": "2026-11-20",
+      "jangkauan_baru": 13
+    },
+    {
+      "tanggal": "2026-11-21",
+      "jangkauan_baru": 5
+    },
+    {
+      "tanggal": "2026-11-22",
+      "jangkauan_baru": 101
+    },
+    {
+      "tanggal": "2026-11-23",
+      "jangkauan_baru": 57
+    },
+    {
+      "tanggal": "2026-11-24",
+      "jangkauan_baru": 112
+    },
+    {
+      "tanggal": "2026-11-25",
+      "jangkauan_baru": 35
+    },
+    {
+      "tanggal": "2026-11-26",
+      "jangkauan_baru": 23
+    },
+    {
+      "tanggal": "2026-11-27",
+      "jangkauan_baru": 31
+    },
+    {
+      "tanggal": "2026-11-28",
+      "jangkauan_baru": 19
+    },
+    {
+      "tanggal": "2026-11-29",
+      "jangkauan_baru": 24
+    },
+    {
+      "tanggal": "2026-11-30",
+      "jangkauan_baru": 211
+    },
+    {
+      "tanggal": "2026-12-01",
+      "jangkauan_baru": 37
+    },
+    {
+      "tanggal": "2026-12-02",
+      "jangkauan_baru": 34
+    },
+    {
+      "tanggal": "2026-12-03",
+      "jangkauan_baru": 1
+    }
+  ],
+  "postingan": [
+    {
+      "permalink": "https://www.instagram.com/p/DgZ7iirIMBm/",
+      "judul": "Operator sekolah, bendahara, kepala sekolah, dan wali kelas: siapa yan",
+      "jenis": "carousel",
+      "tayang": "2026-12-01T19:00:42+07:00",
+      "jangkauan": 2,
+      "tayangan": 6,
+      "suka": 0,
+      "komentar": 0,
+      "simpan": 0,
+      "bagikan": 0,
+      "status": "tidak_efektif",
+      "alasan": "Carousel relatable pertama (POV pulang terakhir, kait D, tanpa foto): jangkauan 2 setelah 37 jam; kait D dan topik operator/kepsek belum menembus pengikut sekalipun mirip reels 29 Nov yang 184.",
+      "gaya": "relatable",
+      "kait": "D",
+      "kode_naskah": null,
+      "jenis_reels": null,
+      "skor": 2
+    },
+    {
+      "permalink": "https://www.instagram.com/p/DgXWwN2lkyE/",
+      "judul": "Notulen rapat pengurus yayasan: format 6 bagian yang bisa langsung dip",
+      "jenis": "carousel",
+      "tayang": "2026-11-30T19:00:47+07:00",
+      "jangkauan": 4,
+      "tayangan": 11,
+      "suka": 0,
+      "komentar": 0,
+      "simpan": 0,
+      "bagikan": 0,
+      "status": "biasa",
+      "alasan": "Carousel layak simpan pertama (notulen, kait A, kertas catatan tanpa foto): jangkauan 4 setelah 61 jam, tanpa simpan/bagikan/komentar. Topik terlalu sempit (sekretaris yayasan).",
+      "gaya": "layak-simpan",
+      "kait": "A",
+      "kode_naskah": null,
+      "jenis_reels": null,
+      "skor": 4
+    },
+    {
+      "permalink": "https://www.instagram.com/p/DgUx9AMlImf/",
+      "judul": "Di meja guru BK ada catatan konseling di buku, dan pengingat tindak la",
+      "jenis": "carousel",
+      "tayang": "2026-11-29T19:00:44+07:00",
+      "jangkauan": 6,
+      "tayangan": 18,
+      "suka": 0,
+      "komentar": 0,
+      "simpan": 0,
+      "bagikan": 0,
+      "status": "biasa",
+      "alasan": "Carousel cerita/produk lama dengan pembuka adegan panjang; jangkauan 6, tanpa interaksi.",
+      "gaya": "produk",
+      "kait": null,
+      "kode_naskah": null,
+      "jenis_reels": null,
+      "skor": 6
+    },
+    {
+      "permalink": "https://www.instagram.com/reel/DgUMqA-ywZO/",
+      "judul": "Kepsek pulang paling akhir bukan karena kerjanya lambat. Urusannya yan",
+      "jenis": "reels",
+      "tayang": "2026-11-29T13:36:33+07:00",
+      "jangkauan": 184,
+      "tayangan": 219,
+      "suka": 5,
+      "komentar": 0,
+      "simpan": 0,
+      "bagikan": 0,
+      "status": "berpotensi",
+      "alasan": "Reels buatan tim, dibuka pernyataan tentang kepala sekolah yang pulang paling akhir. Jangkauan 184 (±37x median akun), 5 suka; topik peran sekolah yang dekat keseharian menang atas semua format otomatis.",
+      "gaya": "manusia",
+      "kait": null,
+      "kode_naskah": null,
+      "jenis_reels": null,
+      "skor": 194
+    },
+    {
+      "permalink": "https://www.instagram.com/p/DgSNKvXkdWj/",
+      "judul": "Seorang wali murid menerima kuitansi SPP dengan nama bulan yang dicore",
+      "jenis": "carousel",
+      "tayang": "2026-11-28T19:00:49+07:00",
+      "jangkauan": 8,
+      "tayangan": 22,
+      "suka": 0,
+      "komentar": 0,
+      "simpan": 0,
+      "bagikan": 0,
+      "status": "biasa",
+      "alasan": "Carousel cerita/produk lama dengan pembuka adegan panjang; jangkauan 8, tanpa interaksi.",
+      "gaya": "produk",
+      "kait": null,
+      "kode_naskah": null,
+      "jenis_reels": null,
+      "skor": 8
+    },
+    {
+      "permalink": "https://www.instagram.com/reel/DgRxqIQBlnT/",
+      "judul": "Kontrak guru bukan sekadar tanda tangan di atas kertas.",
+      "jenis": "reels",
+      "tayang": "2026-11-28T15:01:03+07:00",
+      "jangkauan": 11,
+      "tayangan": 17,
+      "suka": 0,
+      "komentar": 0,
+      "simpan": 0,
+      "bagikan": 0,
+      "status": "berpotensi",
+      "alasan": "Reels papan kapur otomatis dengan pembuka \"X bukan soal Y, tapi Z\"; jangkauan 11 tanpa interaksi.",
+      "gaya": "papan-kapur",
+      "kait": null,
+      "kode_naskah": null,
+      "jenis_reels": null,
+      "skor": 11
+    },
+    {
+      "permalink": "https://www.instagram.com/reel/DgRIkCKgHSX/",
+      "judul": "Supervisi kelas yang baik membina guru, bukan mencari kesalahan.",
+      "jenis": "reels",
+      "tayang": "2026-11-28T09:01:55+07:00",
+      "jangkauan": 18,
+      "tayangan": 18,
+      "suka": 0,
+      "komentar": 0,
+      "simpan": 0,
+      "bagikan": 0,
+      "status": "berpotensi",
+      "alasan": "Reels papan kapur otomatis dengan pembuka \"X bukan soal Y, tapi Z\"; jangkauan 18 tanpa interaksi.",
+      "gaya": "papan-kapur",
+      "kait": null,
+      "kode_naskah": null,
+      "jenis_reels": null,
+      "skor": 18
+    },
+    {
+      "permalink": "https://www.instagram.com/p/DgQ6xtYGB2W/",
+      "judul": "Dua hari sebelum rapat pengurus, sekretaris menanyakan laporan semeste",
+      "jenis": "carousel",
+      "tayang": "2026-11-28T07:00:53+07:00",
+      "jangkauan": 7,
+      "tayangan": 12,
+      "suka": 0,
+      "komentar": 0,
+      "simpan": 0,
+      "bagikan": 0,
+      "status": "biasa",
+      "alasan": "Carousel cerita/produk lama dengan pembuka adegan panjang; jangkauan 7, tanpa interaksi.",
+      "gaya": "produk",
+      "kait": null,
+      "kode_naskah": null,
+      "jenis_reels": null,
+      "skor": 7
+    },
+    {
+      "permalink": "https://www.instagram.com/reel/DgP2EBWA5ze/",
+      "judul": "Sekolah dikenal bukan karena spanduk besar, tapi karena cerita yang ba",
+      "jenis": "reels",
+      "tayang": "2026-11-27T21:01:03+07:00",
+      "jangkauan": 4,
+      "tayangan": 5,
+      "suka": 0,
+      "komentar": 0,
+      "simpan": 0,
+      "bagikan": 0,
+      "status": "biasa",
+      "alasan": "Reels papan kapur otomatis dengan pembuka \"X bukan soal Y, tapi Z\"; jangkauan 4 tanpa interaksi.",
+      "gaya": "papan-kapur",
+      "kait": null,
+      "kode_naskah": null,
+      "jenis_reels": null,
+      "skor": 4
+    },
+    {
+      "permalink": "https://www.instagram.com/p/DgPoXPKmzjj/",
+      "judul": "Jumat sore, dua wali kelas saling bertanya berapa kali seorang siswa s",
+      "jenis": "carousel",
+      "tayang": "2026-11-27T19:00:39+07:00",
+      "jangkauan": 4,
+      "tayangan": 7,
+      "suka": 0,
+      "komentar": 0,
+      "simpan": 0,
+      "bagikan": 0,
+      "status": "biasa",
+      "alasan": "Carousel cerita/produk lama dengan pembuka adegan panjang; jangkauan 4, tanpa interaksi.",
+      "gaya": "produk",
+      "kait": null,
+      "kode_naskah": null,
+      "jenis_reels": null,
+      "skor": 4
+    },
+    {
+      "permalink": "https://www.instagram.com/reel/DgPM3I0zEim/",
+      "judul": "Guru tidak kewalahan bukan karena kerja lebih lama, tapi karena pembag",
+      "jenis": "reels",
+      "tayang": "2026-11-27T15:00:59+07:00",
+      "jangkauan": 15,
+      "tayangan": 18,
+      "suka": 0,
+      "komentar": 0,
+      "simpan": 0,
+      "bagikan": 0,
+      "status": "berpotensi",
+      "alasan": "Reels papan kapur otomatis dengan pembuka \"X bukan soal Y, tapi Z\"; jangkauan 15 tanpa interaksi.",
+      "gaya": "papan-kapur",
+      "kait": null,
+      "kode_naskah": null,
+      "jenis_reels": null,
+      "skor": 15
+    },
+    {
+      "permalink": "https://www.instagram.com/p/DgO4TZnjqAJ/",
+      "judul": "Pukul 10.15, seorang wali murid bertanya tanggal berapa saja anaknya t",
+      "jenis": "carousel",
+      "tayang": "2026-11-27T12:00:47+07:00",
+      "jangkauan": 4,
+      "tayangan": 8,
+      "suka": 0,
+      "komentar": 0,
+      "simpan": 0,
+      "bagikan": 0,
+      "status": "biasa",
+      "alasan": "Carousel cerita/produk lama dengan pembuka adegan panjang; jangkauan 4, tanpa interaksi.",
+      "gaya": "produk",
+      "kait": null,
+      "kode_naskah": null,
+      "jenis_reels": null,
+      "skor": 4
+    },
+    {
+      "permalink": "https://www.instagram.com/reel/DgOjqg8hlZ1/",
+      "judul": "Mutu sekolah bukan soal gedung megah, tapi soal kebiasaan.",
+      "jenis": "reels",
+      "tayang": "2026-11-27T09:01:07+07:00",
+      "jangkauan": 10,
+      "tayangan": 9,
+      "suka": 0,
+      "komentar": 0,
+      "simpan": 0,
+      "bagikan": 0,
+      "status": "berpotensi",
+      "alasan": "Reels papan kapur otomatis dengan pembuka \"X bukan soal Y, tapi Z\"; jangkauan 10 tanpa interaksi.",
+      "gaya": "papan-kapur",
+      "kait": null,
+      "kode_naskah": null,
+      "jenis_reels": null,
+      "skor": 10
+    },
+    {
+      "permalink": "https://www.instagram.com/p/DgOV9jtlBQe/",
+      "judul": "Sore di hari terakhir kerja, ketua pengurus bertanya apakah operator y",
+      "jenis": "carousel",
+      "tayang": "2026-11-27T07:00:42+07:00",
+      "jangkauan": 4,
+      "tayangan": 5,
+      "suka": 0,
+      "komentar": 0,
+      "simpan": 0,
+      "bagikan": 0,
+      "status": "biasa",
+      "alasan": "Carousel cerita/produk lama dengan pembuka adegan panjang; jangkauan 4, tanpa interaksi.",
+      "gaya": "produk",
+      "kait": null,
+      "kode_naskah": null,
+      "jenis_reels": null,
+      "skor": 4
+    },
+    {
+      "permalink": "https://www.instagram.com/reel/DgNRXE2ht15/",
+      "judul": "Rapor tepat waktu bukan soal ngebut di akhir, tapi soal jadwal.",
+      "jenis": "reels",
+      "tayang": "2026-11-26T21:01:52+07:00",
+      "jangkauan": 8,
+      "tayangan": 10,
+      "suka": 0,
+      "komentar": 0,
+      "simpan": 0,
+      "bagikan": 0,
+      "status": "biasa",
+      "alasan": "Reels papan kapur otomatis dengan pembuka \"X bukan soal Y, tapi Z\"; jangkauan 8 tanpa interaksi.",
+      "gaya": "papan-kapur",
+      "kait": null,
+      "kode_naskah": null,
+      "jenis_reels": null,
+      "skor": 8
+    },
+    {
+      "permalink": "https://www.instagram.com/p/DgNDkp3G8sc/",
+      "judul": "Sebelum datang ke sekolah, calon orang tua biasanya mengintip lewat HP",
+      "jenis": "carousel",
+      "tayang": "2026-11-26T19:00:46+07:00",
+      "jangkauan": 4,
+      "tayangan": 6,
+      "suka": 0,
+      "komentar": 0,
+      "simpan": 0,
+      "bagikan": 0,
+      "status": "biasa",
+      "alasan": "Carousel cerita/produk lama dengan pembuka adegan panjang; jangkauan 4, tanpa interaksi.",
+      "gaya": "produk",
+      "kait": null,
+      "kode_naskah": null,
+      "jenis_reels": null,
+      "skor": 4
+    },
+    {
+      "permalink": "https://www.instagram.com/reel/DgMoFB4qcYB/",
+      "judul": "Tenaga kependidikan bukan sekadar pelengkap yang mengurus berkas. Mere",
+      "jenis": "reels",
+      "tayang": "2026-11-26T15:01:11+07:00",
+      "jangkauan": 10,
+      "tayangan": 10,
+      "suka": 0,
+      "komentar": 0,
+      "simpan": 0,
+      "bagikan": 0,
+      "status": "berpotensi",
+      "alasan": "Reels papan kapur otomatis dengan pembuka \"X bukan soal Y, tapi Z\"; jangkauan 10 tanpa interaksi.",
+      "gaya": "papan-kapur",
+      "kait": null,
+      "kode_naskah": null,
+      "jenis_reels": null,
+      "skor": 10
+    },
+    {
+      "permalink": "https://www.instagram.com/p/DgMTguLkdMO/",
+      "judul": "Malam hari, kepala sekolah bertanya apakah data siswa baru sudah masuk",
+      "jenis": "carousel",
+      "tayang": "2026-11-26T12:00:48+07:00",
+      "jangkauan": 4,
+      "tayangan": 6,
+      "suka": 0,
+      "komentar": 0,
+      "simpan": 0,
+      "bagikan": 0,
+      "status": "biasa",
+      "alasan": "Carousel cerita/produk lama dengan pembuka adegan panjang; jangkauan 4, tanpa interaksi.",
+      "gaya": "produk",
+      "kait": null,
+      "kode_naskah": null,
+      "jenis_reels": null,
+      "skor": 4
+    },
+    {
+      "permalink": "https://www.instagram.com/reel/DgL-3rHPbOT/",
+      "judul": "Evaluasi akhir semester yang berguna bukan cuma melihat nilai, tapi be",
+      "jenis": "reels",
+      "tayang": "2026-11-26T09:00:47+07:00",
+      "jangkauan": 8,
+      "tayangan": 8,
+      "suka": 0,
+      "komentar": 0,
+      "simpan": 0,
+      "bagikan": 0,
+      "status": "biasa",
+      "alasan": "Reels papan kapur otomatis dengan pembuka \"X bukan soal Y, tapi Z\"; jangkauan 8 tanpa interaksi.",
+      "gaya": "papan-kapur",
+      "kait": null,
+      "kode_naskah": null,
+      "jenis_reels": null,
+      "skor": 8
+    }
+  ],
+  "perbandingan_gaya": [
+    {
+      "gaya": "manusia",
+      "jumlah": 1,
+      "median_skor": 194,
+      "median_jangkauan": 184,
+      "catatan": "Satu video, jangkauan 184; puluhan kali lipat format lain."
+    },
+    {
+      "gaya": "papan-kapur",
+      "jumlah": 8,
+      "median_skor": 10.0,
+      "median_jangkauan": 10.0,
+      "catatan": "Cetakan sama, median rendah, tanpa interaksi; sudah dihentikan."
+    },
+    {
+      "gaya": "produk",
+      "jumlah": 8,
+      "median_skor": 4.0,
+      "median_jangkauan": 4.0,
+      "catatan": "Carousel cerita lama; median 4-6, tanpa interaksi; sudah dihentikan."
+    },
+    {
+      "gaya": "layak-simpan",
+      "jumlah": 1,
+      "median_skor": 4,
+      "median_jangkauan": 4,
+      "catatan": "Satu carousel (notulen) jangkauan 4; belum terbukti."
+    },
+    {
+      "gaya": "relatable",
+      "jumlah": 1,
+      "median_skor": 2,
+      "median_jangkauan": 2,
+      "catatan": "Satu carousel (POV) jangkauan 2; belum terbukti, topiknya sama dengan reels yang 184 tetapi format carousel jauh lebih sepi."
+    }
+  ],
+  "pelajaran": [
+    "Carousel yang dibuat ulang dengan gaya baru (notulen 4, POV 2) tidak lebih baik dari carousel cerita lama (4-8): perubahan tampilan saja belum cukup, dan jangkauan carousel terus turun.",
+    "Satu-satunya lonjakan sejak 28 Nov berasal dari reels (dibagikan Instagram ke non-pengikut), dan topiknya peran sekolah sehari-hari (kepsek pulang terakhir). Carousel hanya dilihat pengikut (10 orang).",
+    "Jangkauan harian akun 1-37 sejak 1 Des; tanpa reels baru, akun nyaris tidak bergerak. Reels RM-01 dan RM-02 belum diunggah."
+  ],
+  "revisi": [
+    "Kait C (Kesalahan umum), berbeda dari B kemarin; sampul berisi 'Kesalahan umum, Izin Siswa Cuma di Chat?'.",
+    "Topik keseharian wali kelas yang dekat dengan semua guru (izin siswa lewat chat pribadi), bukan peran yayasan yang sempit; bentuk tangkapan chat WA agar langsung dikenali.",
+    "Jenis produk (jatah satu per minggu): fitur Izin Siswa dibungkus 3 akibat lalu tabel sebelum/sesudah, ajakan komentar angka 1/2/3 dan tandai wali kelas."
+  ],
+  "konten_besok": [
+    {
+      "waktu": "2026-12-04T19:00:00+07:00",
+      "jenis": "carousel",
+      "judul": "Kesalahan Umum, Izin Siswa Cuma di Chat?",
+      "kait": "C",
+      "alasan": "Produk Akadiva (Izin Siswa), topik wali kelas yang dialami banyak guru; mudah ditandai ke teman."
+    }
+  ],
+  "butuh_bantuan": [
+    "Reels buatan tim adalah satu-satunya yang menjangkau orang baru, tetapi belum ada reels baru sejak 29 Nov. Mohon unggah RM-01 (operator lembur) dan RM-02 (nilai H-3 rapor); caption sudah ada di Reels Manusia/daftar.json.",
+    "Reels 29 Nov (jangkauan 184) layak dibagikan ke grup WA guru dan dipromosikan sekitar Rp20 ribu."
+  ],
+  "eksperimen": {
+    "nama": "Jenis carousel paling efektif",
+    "hipotesis": "Carousel layak simpan dan relatable mendapat skor lebih tinggi dari carousel cerita/produk.",
+    "status": "belum_jelas",
+    "hasil": "Layak simpan 4, relatable 2; keduanya tidak di atas carousel cerita lama (median 4). Belum ada bukti bahwa jenis carousel adalah penentunya; format carousel sendiri tampaknya terbatas di 10 pengikut."
+  }
+}
