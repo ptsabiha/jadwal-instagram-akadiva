@@ -1,31 +1,52 @@
 {
-  "diambil": "2026-12-04T08:07:29+07:00",
+  "diambil": "2026-12-05T06:17:27+07:00",
   "akun": "akadiva.app",
   "pengikut": 10,
   "mengikuti": 21,
-  "jumlah_postingan": 32,
+  "jumlah_postingan": 33,
   "izin_insights": true,
   "catatan": "",
   "media": [
     {
-      "id": "18082969619417897",
+      "id": "18139144042761733",
       "media_type": "CAROUSEL_ALBUM",
       "media_product_type": "FEED",
-      "permalink": "https://www.instagram.com/p/DgfFIirEXg-/",
-      "timestamp": "2026-12-03T12:00:45+0000",
+      "permalink": "https://www.instagram.com/p/Dghp7YvEW11/",
+      "timestamp": "2026-12-04T12:00:44+0000",
       "like_count": 0,
       "comments_count": 0,
-      "caption_awal": "Administrasi sekolah saat PAS: menurut kamu, siapa yang paling sibuk?",
-      "panjang_caption": 563,
+      "caption_awal": "Izin siswa lewat chat pribadi wali kelas: ini 3 akibatnya di rekap absen.",
+      "panjang_caption": 541,
       "insights": {
-        "reach": 2,
-        "views": 5,
+        "reach": 3,
+        "views": 4,
         "likes": 0,
         "comments": 0,
         "saved": 0,
         "shares": 0,
         "total_interactions": 0,
         "tingkat_interaksi_persen": 0
+      }
+    },
+    {
+      "id": "18082969619417897",
+      "media_type": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "permalink": "https://www.instagram.com/p/DgfFIirEXg-/",
+      "timestamp": "2026-12-03T12:00:45+0000",
+      "like_count": 1,
+      "comments_count": 0,
+      "caption_awal": "Administrasi sekolah saat PAS: menurut kamu, siapa yang paling sibuk?",
+      "panjang_caption": 563,
+      "insights": {
+        "reach": 7,
+        "views": 15,
+        "likes": 1,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "tingkat_interaksi_persen": 14.29
       }
     },
     {
@@ -39,8 +60,8 @@
       "caption_awal": "Pesan ke wali murid: 3 contoh kalimat siap salin untuk anak yang sering terlambat, nilainya turun, atau jarang masuk.",
       "panjang_caption": 572,
       "insights": {
-        "reach": 3,
-        "views": 9,
+        "reach": 5,
+        "views": 15,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -60,8 +81,8 @@
       "caption_awal": "Operator sekolah, bendahara, kepala sekolah, dan wali kelas: siapa yang paling sering pulang terakhir?",
       "panjang_caption": 477,
       "insights": {
-        "reach": 3,
-        "views": 9,
+        "reach": 4,
+        "views": 11,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -81,8 +102,8 @@
       "caption_awal": "Notulen rapat pengurus yayasan: format 6 bagian yang bisa langsung dipakai.",
       "panjang_caption": 532,
       "insights": {
-        "reach": 4,
-        "views": 11,
+        "reach": 5,
+        "views": 12,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -118,19 +139,19 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DgUMqA-ywZO/",
       "timestamp": "2026-11-29T06:36:33+0000",
-      "like_count": 5,
+      "like_count": 6,
       "comments_count": 0,
       "caption_awal": "Kepsek pulang paling akhir bukan karena kerjanya lambat. Urusannya yang tercecer 📂",
       "panjang_caption": 669,
       "insights": {
-        "reach": 184,
-        "views": 220,
-        "likes": 5,
+        "reach": 188,
+        "views": 226,
+        "likes": 6,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "total_interactions": 7,
-        "tingkat_interaksi_persen": 3.8
+        "total_interactions": 8,
+        "tingkat_interaksi_persen": 4.26
       }
     },
     {
@@ -249,8 +270,8 @@
       "caption_awal": "Jumat sore, dua wali kelas saling bertanya berapa kali seorang siswa sakit bulan lalu. Dua-duanya masih menghitung dari ",
       "panjang_caption": 594,
       "insights": {
-        "reach": 4,
-        "views": 7,
+        "reach": 5,
+        "views": 8,
         "likes": 0,
         "comments": 0,
         "saved": 0,
