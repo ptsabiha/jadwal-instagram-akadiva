@@ -1,24 +1,24 @@
 {
-  "diambil": "2026-12-05T06:17:27+07:00",
+  "diambil": "2026-12-06T05:44:05+07:00",
   "akun": "akadiva.app",
   "pengikut": 10,
   "mengikuti": 21,
-  "jumlah_postingan": 33,
+  "jumlah_postingan": 34,
   "izin_insights": true,
   "catatan": "",
   "media": [
     {
-      "id": "18139144042761733",
+      "id": "18137906113806378",
       "media_type": "CAROUSEL_ALBUM",
       "media_product_type": "FEED",
-      "permalink": "https://www.instagram.com/p/Dghp7YvEW11/",
-      "timestamp": "2026-12-04T12:00:44+0000",
+      "permalink": "https://www.instagram.com/p/DgkOty5lUub/",
+      "timestamp": "2026-12-05T12:00:40+0000",
       "like_count": 0,
       "comments_count": 0,
-      "caption_awal": "Izin siswa lewat chat pribadi wali kelas: ini 3 akibatnya di rekap absen.",
-      "panjang_caption": 541,
+      "caption_awal": "Catatan wali kelas di rapor: 9 contoh kalimat siap salin untuk siswa rajin, perlu dorongan, dan pendiam.",
+      "panjang_caption": 597,
       "insights": {
-        "reach": 3,
+        "reach": 2,
         "views": 4,
         "likes": 0,
         "comments": 0,
@@ -26,6 +26,27 @@
         "shares": 0,
         "total_interactions": 0,
         "tingkat_interaksi_persen": 0
+      }
+    },
+    {
+      "id": "18139144042761733",
+      "media_type": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "permalink": "https://www.instagram.com/p/Dghp7YvEW11/",
+      "timestamp": "2026-12-04T12:00:44+0000",
+      "like_count": 1,
+      "comments_count": 0,
+      "caption_awal": "Izin siswa lewat chat pribadi wali kelas: ini 3 akibatnya di rekap absen.",
+      "panjang_caption": 541,
+      "insights": {
+        "reach": 5,
+        "views": 10,
+        "likes": 1,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "tingkat_interaksi_persen": 20
       }
     },
     {
@@ -39,14 +60,14 @@
       "caption_awal": "Administrasi sekolah saat PAS: menurut kamu, siapa yang paling sibuk?",
       "panjang_caption": 563,
       "insights": {
-        "reach": 7,
-        "views": 15,
+        "reach": 8,
+        "views": 18,
         "likes": 1,
         "comments": 0,
         "saved": 0,
         "shares": 0,
         "total_interactions": 1,
-        "tingkat_interaksi_persen": 14.29
+        "tingkat_interaksi_persen": 12.5
       }
     },
     {
@@ -55,19 +76,19 @@
       "media_product_type": "FEED",
       "permalink": "https://www.instagram.com/p/DgcgVhNEQyx/",
       "timestamp": "2026-12-02T12:00:43+0000",
-      "like_count": 0,
+      "like_count": 1,
       "comments_count": 0,
       "caption_awal": "Pesan ke wali murid: 3 contoh kalimat siap salin untuk anak yang sering terlambat, nilainya turun, atau jarang masuk.",
       "panjang_caption": 572,
       "insights": {
-        "reach": 5,
-        "views": 15,
-        "likes": 0,
+        "reach": 6,
+        "views": 19,
+        "likes": 1,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "total_interactions": 0,
-        "tingkat_interaksi_persen": 0
+        "total_interactions": 1,
+        "tingkat_interaksi_persen": 16.67
       }
     },
     {
@@ -81,8 +102,8 @@
       "caption_awal": "Operator sekolah, bendahara, kepala sekolah, dan wali kelas: siapa yang paling sering pulang terakhir?",
       "panjang_caption": 477,
       "insights": {
-        "reach": 4,
-        "views": 11,
+        "reach": 5,
+        "views": 14,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -207,8 +228,8 @@
       "caption_awal": "Supervisi kelas yang baik membina guru, bukan mencari kesalahan.",
       "panjang_caption": 336,
       "insights": {
-        "reach": 18,
-        "views": 18,
+        "reach": 19,
+        "views": 19,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -271,7 +292,7 @@
       "panjang_caption": 594,
       "insights": {
         "reach": 5,
-        "views": 8,
+        "views": 9,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -459,8 +480,8 @@
       "caption_awal": "Evaluasi akhir semester yang berguna bukan cuma melihat nilai, tapi berujung pada tindakan.",
       "panjang_caption": 357,
       "insights": {
-        "reach": 8,
-        "views": 8,
+        "reach": 9,
+        "views": 9,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -543,14 +564,14 @@
       "caption_awal": "Hari Guru bukan hanya soal bunga dan ucapan, tapi soal guru yang merasa dihargai sepanjang tahun.",
       "panjang_caption": 366,
       "insights": {
-        "reach": 5,
-        "views": 7,
+        "reach": 6,
+        "views": 8,
         "likes": 1,
         "comments": 0,
         "saved": 0,
         "shares": 0,
         "total_interactions": 1,
-        "tingkat_interaksi_persen": 20
+        "tingkat_interaksi_persen": 16.67
       }
     },
     {
@@ -564,8 +585,8 @@
       "caption_awal": "Pukul 10.40, wali murid mengabarkan bahwa kelas 7B tidak ada gurunya sejak jam kedua. Kepala sekolah baru tahu dari oran",
       "panjang_caption": 629,
       "insights": {
-        "reach": 2,
-        "views": 3,
+        "reach": 3,
+        "views": 4,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -921,7 +942,7 @@
       "caption_awal": "Guru baru betah bukan hanya karena gaji, tapi karena merasa dibimbing.",
       "panjang_caption": 342,
       "insights": {
-        "reach": 5,
+        "reach": 6,
         "views": 8,
         "likes": 0,
         "comments": 0,
