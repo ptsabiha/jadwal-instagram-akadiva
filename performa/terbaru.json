@@ -1,12 +1,33 @@
 {
-  "diambil": "2026-12-06T05:44:05+07:00",
+  "diambil": "2026-12-07T05:48:15+07:00",
   "akun": "akadiva.app",
   "pengikut": 10,
   "mengikuti": 21,
-  "jumlah_postingan": 34,
+  "jumlah_postingan": 35,
   "izin_insights": true,
   "catatan": "",
   "media": [
+    {
+      "id": "18095942186694346",
+      "media_type": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "permalink": "https://www.instagram.com/p/DgmzhEEm2vM/",
+      "timestamp": "2026-12-06T12:00:43+0000",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption_awal": "Jadwal nyicil nilai rapor: 14 hari menuju pembagian rapor, dari susulan sampai nilai dikunci.",
+      "panjang_caption": 581,
+      "insights": {
+        "reach": 4,
+        "views": 6,
+        "likes": 0,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "tingkat_interaksi_persen": 0
+      }
+    },
     {
       "id": "18137906113806378",
       "media_type": "CAROUSEL_ALBUM",
@@ -18,8 +39,8 @@
       "caption_awal": "Catatan wali kelas di rapor: 9 contoh kalimat siap salin untuk siswa rajin, perlu dorongan, dan pendiam.",
       "panjang_caption": 597,
       "insights": {
-        "reach": 2,
-        "views": 4,
+        "reach": 4,
+        "views": 9,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -39,14 +60,14 @@
       "caption_awal": "Izin siswa lewat chat pribadi wali kelas: ini 3 akibatnya di rekap absen.",
       "panjang_caption": 541,
       "insights": {
-        "reach": 5,
-        "views": 10,
+        "reach": 6,
+        "views": 12,
         "likes": 1,
         "comments": 0,
         "saved": 0,
         "shares": 0,
         "total_interactions": 1,
-        "tingkat_interaksi_persen": 20
+        "tingkat_interaksi_persen": 16.67
       }
     },
     {
@@ -165,14 +186,14 @@
       "caption_awal": "Kepsek pulang paling akhir bukan karena kerjanya lambat. Urusannya yang tercecer 📂",
       "panjang_caption": 669,
       "insights": {
-        "reach": 188,
+        "reach": 189,
         "views": 226,
         "likes": 6,
         "comments": 0,
         "saved": 0,
         "shares": 0,
         "total_interactions": 8,
-        "tingkat_interaksi_persen": 4.26
+        "tingkat_interaksi_persen": 4.23
       }
     },
     {
@@ -670,7 +691,7 @@
       "panjang_caption": 1171,
       "insights": {
         "reach": 5,
-        "views": 8,
+        "views": 9,
         "likes": 0,
         "comments": 0,
         "saved": 0,
