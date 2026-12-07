@@ -1,0 +1,266 @@
+{
+  "tanggal": "2026-12-07",
+  "dibuat": "2026-12-07T08:30:00+07:00",
+  "ringkasan": "Pengikut 10. Jangkauan baru 24 jam terakhir hanya 8 orang; belum ada komentar, simpan, atau bagikan. Carousel 4-8 jangkauan apa pun jenis dan kaitnya; hanya reels tim 29 Nov (189) yang menembus. Carousel besok (Selasa): daftar periksa tutup buku akhir tahun untuk bendahara, layak simpan.",
+  "angka": {
+    "pengikut": 10,
+    "pengikut_kemarin": 10,
+    "jangkauan_7hari": null,
+    "jangkauan_7hari_sebelumnya": null,
+    "interaksi_7hari": null,
+    "median_jangkauan_14hari": 5
+  },
+  "jangkauan_harian": [
+    {
+      "tanggal": "2026-11-24",
+      "jangkauan_baru": 112
+    },
+    {
+      "tanggal": "2026-11-25",
+      "jangkauan_baru": 35
+    },
+    {
+      "tanggal": "2026-11-26",
+      "jangkauan_baru": 23
+    },
+    {
+      "tanggal": "2026-11-27",
+      "jangkauan_baru": 31
+    },
+    {
+      "tanggal": "2026-11-28",
+      "jangkauan_baru": 19
+    },
+    {
+      "tanggal": "2026-11-29",
+      "jangkauan_baru": 24
+    },
+    {
+      "tanggal": "2026-11-30",
+      "jangkauan_baru": 211
+    },
+    {
+      "tanggal": "2026-12-01",
+      "jangkauan_baru": 37
+    },
+    {
+      "tanggal": "2026-12-02",
+      "jangkauan_baru": 34
+    },
+    {
+      "tanggal": "2026-12-03",
+      "jangkauan_baru": 1
+    },
+    {
+      "tanggal": "2026-12-04",
+      "jangkauan_baru": 6
+    },
+    {
+      "tanggal": "2026-12-05",
+      "jangkauan_baru": 17
+    },
+    {
+      "tanggal": "2026-12-06",
+      "jangkauan_baru": 12
+    },
+    {
+      "tanggal": "2026-12-07",
+      "jangkauan_baru": 8
+    }
+  ],
+  "postingan": [
+    {
+      "permalink": "https://www.instagram.com/p/DgkOty5lUub/",
+      "judul": "Catatan wali kelas di rapor: 9 kalimat siap salin",
+      "jenis": "carousel",
+      "tayang": "2026-12-05T19:00:40+07:00",
+      "jangkauan": 4,
+      "tayangan": 9,
+      "suka": 0,
+      "komentar": 0,
+      "simpan": 0,
+      "bagikan": 0,
+      "status": "tidak_efektif",
+      "alasan": "Layak simpan musiman, kait A: jangkauan 4 setelah 35 jam (<0,7x median 5), tanpa suka/simpan/bagikan/komentar; hanya dilihat pengikut.",
+      "gaya": "layak-simpan",
+      "kait": "A",
+      "kode_naskah": null,
+      "jenis_reels": null,
+      "skor": 4
+    },
+    {
+      "permalink": "https://www.instagram.com/p/Dghp7YvEW11/",
+      "judul": "Izin siswa lewat chat pribadi wali kelas: 3 akibatnya",
+      "jenis": "carousel",
+      "tayang": "2026-12-04T19:00:44+07:00",
+      "jangkauan": 6,
+      "tayangan": 12,
+      "suka": 1,
+      "komentar": 0,
+      "simpan": 0,
+      "bagikan": 0,
+      "status": "biasa",
+      "alasan": "Produk Izin Siswa, kait C: jangkauan 6 dan 1 suka dari pengikut; setara carousel lain.",
+      "gaya": "produk",
+      "kait": "C",
+      "kode_naskah": null,
+      "jenis_reels": null,
+      "skor": 8
+    },
+    {
+      "permalink": "https://www.instagram.com/p/DgfFIirEXg-/",
+      "judul": "Menurut kamu, siapa paling sibuk saat PAS?",
+      "jenis": "carousel",
+      "tayang": "2026-12-03T19:00:45+07:00",
+      "jangkauan": 8,
+      "tayangan": 18,
+      "suka": 1,
+      "komentar": 0,
+      "simpan": 0,
+      "bagikan": 0,
+      "status": "biasa",
+      "alasan": "Surat suara 4 peran, kait B: jangkauan 8 (tertinggi pekan ini) dan 1 suka, tanpa komentar; ajakan pilih kubu belum memancing jawaban.",
+      "gaya": "relatable",
+      "kait": "B",
+      "kode_naskah": null,
+      "jenis_reels": null,
+      "skor": 10
+    },
+    {
+      "permalink": "https://www.instagram.com/p/DgcgVhNEQyx/",
+      "judul": "Pesan ke wali murid: 3 contoh kalimat siap salin",
+      "jenis": "carousel",
+      "tayang": "2026-12-02T19:00:43+07:00",
+      "jangkauan": 6,
+      "tayangan": 19,
+      "suka": 1,
+      "komentar": 0,
+      "simpan": 0,
+      "bagikan": 0,
+      "status": "biasa",
+      "alasan": "Layak simpan, kait F: jangkauan 6, 1 suka, tanpa simpan walau isinya siap salin.",
+      "gaya": "layak-simpan",
+      "kait": "F",
+      "kode_naskah": null,
+      "jenis_reels": null,
+      "skor": 8
+    },
+    {
+      "permalink": "https://www.instagram.com/p/DgZ7iirIMBm/",
+      "judul": "POV: kamu yang pulang terakhir",
+      "jenis": "carousel",
+      "tayang": "2026-12-01T19:00:42+07:00",
+      "jangkauan": 5,
+      "tayangan": 14,
+      "suka": 0,
+      "komentar": 0,
+      "simpan": 0,
+      "bagikan": 0,
+      "status": "biasa",
+      "alasan": "POV, kait D: jangkauan 5; topik sama dengan reels tim 189, jadi bedanya di sebaran ke non-pengikut.",
+      "gaya": "relatable",
+      "kait": "D",
+      "kode_naskah": null,
+      "jenis_reels": null,
+      "skor": 5
+    },
+    {
+      "permalink": "https://www.instagram.com/p/DgXWwN2lkyE/",
+      "judul": "Notulen rapat pengurus yayasan: format 6 bagian",
+      "jenis": "carousel",
+      "tayang": "2026-11-30T19:00:47+07:00",
+      "jangkauan": 5,
+      "tayangan": 12,
+      "suka": 0,
+      "komentar": 0,
+      "simpan": 0,
+      "bagikan": 0,
+      "status": "biasa",
+      "alasan": "Template notulen, kait A: jangkauan 5, tanpa simpan.",
+      "gaya": "layak-simpan",
+      "kait": "A",
+      "kode_naskah": null,
+      "jenis_reels": null,
+      "skor": 5
+    },
+    {
+      "permalink": "https://www.instagram.com/reel/DgUMqA-ywZO/",
+      "judul": "Kepsek pulang paling akhir (reels tim)",
+      "jenis": "reels",
+      "tayang": "2026-11-29T13:36:00+07:00",
+      "jangkauan": 189,
+      "tayangan": 226,
+      "suka": 6,
+      "komentar": 0,
+      "simpan": 0,
+      "bagikan": 0,
+      "status": "berpotensi",
+      "alasan": "Reels buatan tim, jangkauan 189 (±38x median 5): dibagikan ke non-pengikut; belum ada reels baru sejak itu.",
+      "gaya": "manusia",
+      "kait": "A",
+      "kode_naskah": null,
+      "jenis_reels": null,
+      "skor": 201
+    }
+  ],
+  "perbandingan_gaya": [
+    {
+      "gaya": "manusia",
+      "jumlah": 1,
+      "median_skor": 191,
+      "median_jangkauan": 189,
+      "catatan": "Satu video; ±38x lebih tinggi dari carousel."
+    },
+    {
+      "gaya": "relatable",
+      "jumlah": 2,
+      "median_skor": 7.5,
+      "median_jangkauan": 6.5,
+      "catatan": "POV 5, polling PAS 8; sedikit di atas jenis lain."
+    },
+    {
+      "gaya": "layak-simpan",
+      "jumlah": 3,
+      "median_skor": 6,
+      "median_jangkauan": 5,
+      "catatan": "Notulen 5, contoh pesan 6, catatan rapor 4; tanpa simpan sama sekali."
+    },
+    {
+      "gaya": "produk",
+      "jumlah": 1,
+      "median_skor": 8,
+      "median_jangkauan": 6,
+      "catatan": "Izin Siswa 6; tidak beda dengan jenis lain."
+    }
+  ],
+  "pelajaran": [
+    "Jangkauan 24 jam turun ke 8: carousel hanya sampai ke pengikut (10 akun), apa pun jenis, kait, atau tata letaknya.",
+    "Layak simpan belum dapat satu pun simpan dalam 3 kali percobaan; isi bermanfaat saja tidak menggerakkan pengikut yang sangat sedikit.",
+    "Reels tim tetap satu-satunya yang menembus (189). Tidak ada reels baru sejak 29 Nov."
+  ],
+  "revisi": [
+    "Jenis layak simpan dengan peran bendahara (belum pernah dipakai kait A untuk bendahara), momen tutup buku akhir tahun.",
+    "Kait A (pertanyaan ke peran), berbeda dari hari ini (D). Ajakan balas angka 1-6 dan tandai bendahara.",
+    "Tata letak baru: map file bertab dengan kotak centang. Tanpa foto, tanpa cerita."
+  ],
+  "konten_besok": [
+    {
+      "waktu": "2026-12-08T19:00:00+07:00",
+      "jenis": "carousel",
+      "judul": "Bendahara, Tutup Buku Sudah Siap?",
+      "kait": "A",
+      "alasan": "Daftar periksa 6 hal akhir tahun, layak simpan; ajakan pilih angka dan tandai bendahara."
+    }
+  ],
+  "butuh_bantuan": [
+    "Unggah reels RM-01 (operator pulang paling akhir) dan RM-02 (nilai belum masuk H-3 rapor); belum ada reels baru sejak 29 Nov dan reels tim adalah satu-satunya yang menembus.",
+    "Bagikan carousel Selasa ke 3-5 grup WA bendahara/yayasan lewat tombol Bagikan Instagram.",
+    "Naskah reels manusia: RM-01 sampai RM-06 semuanya masih belum tayang."
+  ],
+  "eksperimen": {
+    "nama": "Minggu 4 (5-12 Des): ajakan pilih kubu + momen musiman",
+    "hipotesis": "Carousel momen akhir semester dengan ajakan satu kata dan tandai teman memancing komentar/tandai pertama dan median jangkauan naik ke 8 atau lebih.",
+    "status": "berjalan",
+    "hasil": "Sampai 7 Des: catatan rapor 4, Nyicil/Kebut 4 (baru 11 jam), belum ada komentar; arah belum menunjang hipotesis. Dinilai Sabtu 12 Des."
+  }
+}
