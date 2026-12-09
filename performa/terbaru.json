@@ -1,12 +1,33 @@
 {
-  "diambil": "2026-12-08T12:03:54+07:00",
+  "diambil": "2026-12-09T08:53:22+07:00",
   "akun": "akadiva.app",
   "pengikut": 10,
   "mengikuti": 21,
-  "jumlah_postingan": 36,
+  "jumlah_postingan": 37,
   "izin_insights": true,
   "catatan": "",
   "media": [
+    {
+      "id": "17981100432175832",
+      "media_type": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "permalink": "https://www.instagram.com/p/Dgr9HRtoIEU/",
+      "timestamp": "2026-12-08T12:00:47+0000",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption_awal": "Tutup buku akhir tahun sekolah: 6 hal yang perlu dicek bendahara sebelum libur dan sebelum rapat pengurus.",
+      "panjang_caption": 615,
+      "insights": {
+        "reach": 3,
+        "views": 6,
+        "likes": 0,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "tingkat_interaksi_persen": 0
+      }
+    },
     {
       "id": "18402437764203935",
       "media_type": "CAROUSEL_ALBUM",
@@ -19,7 +40,7 @@
       "panjang_caption": 522,
       "insights": {
         "reach": 3,
-        "views": 3,
+        "views": 7,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -40,7 +61,7 @@
       "panjang_caption": 581,
       "insights": {
         "reach": 5,
-        "views": 13,
+        "views": 14,
         "likes": 0,
         "comments": 0,
         "saved": 0,
