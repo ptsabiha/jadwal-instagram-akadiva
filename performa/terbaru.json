@@ -1,31 +1,52 @@
 {
-  "diambil": "2026-12-09T08:53:22+07:00",
+  "diambil": "2026-12-10T13:18:11+07:00",
   "akun": "akadiva.app",
   "pengikut": 10,
   "mengikuti": 21,
-  "jumlah_postingan": 37,
+  "jumlah_postingan": 38,
   "izin_insights": true,
   "catatan": "",
   "media": [
     {
-      "id": "17981100432175832",
+      "id": "18113426966214879",
       "media_type": "CAROUSEL_ALBUM",
       "media_product_type": "FEED",
-      "permalink": "https://www.instagram.com/p/Dgr9HRtoIEU/",
-      "timestamp": "2026-12-08T12:00:47+0000",
+      "permalink": "https://www.instagram.com/p/Dguh5pPG8Vq/",
+      "timestamp": "2026-12-09T12:00:43+0000",
       "like_count": 0,
       "comments_count": 0,
-      "caption_awal": "Tutup buku akhir tahun sekolah: 6 hal yang perlu dicek bendahara sebelum libur dan sebelum rapat pengurus.",
-      "panjang_caption": 615,
+      "caption_awal": "Libur semester guru dan tendik: menurut kamu, siapa yang paling susah lepas dari kerjaan?",
+      "panjang_caption": 472,
       "insights": {
-        "reach": 3,
-        "views": 6,
+        "reach": 1,
+        "views": 1,
         "likes": 0,
         "comments": 0,
         "saved": 0,
         "shares": 0,
         "total_interactions": 0,
         "tingkat_interaksi_persen": 0
+      }
+    },
+    {
+      "id": "17981100432175832",
+      "media_type": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "permalink": "https://www.instagram.com/p/Dgr9HRtoIEU/",
+      "timestamp": "2026-12-08T12:00:47+0000",
+      "like_count": 1,
+      "comments_count": 0,
+      "caption_awal": "Tutup buku akhir tahun sekolah: 6 hal yang perlu dicek bendahara sebelum libur dan sebelum rapat pengurus.",
+      "panjang_caption": 615,
+      "insights": {
+        "reach": 5,
+        "views": 12,
+        "likes": 1,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "tingkat_interaksi_persen": 20
       }
     },
     {
@@ -39,8 +60,8 @@
       "caption_awal": "Operator sekolah: permintaan apa yang paling sering datang di Senin pagi?",
       "panjang_caption": 522,
       "insights": {
-        "reach": 3,
-        "views": 7,
+        "reach": 4,
+        "views": 9,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -1363,7 +1384,7 @@
       "panjang_caption": 500,
       "insights": {
         "reach": 221,
-        "views": 307,
+        "views": 308,
         "likes": 9,
         "comments": 0,
         "saved": 1,
