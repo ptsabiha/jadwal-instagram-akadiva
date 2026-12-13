@@ -1,0 +1,254 @@
+{
+  "tanggal": "2026-12-13",
+  "dibuat": "2026-12-13T08:10:00+07:00",
+  "ringkasan": "Data Instagram terbaru 12 Des 15.14 (belum ada data baru sejak laporan kemarin); carousel 12 Des belum bisa dinilai. Pengikut 10. Carousel 6-11 Des berjangkauan 3-6 (median 4,5), 2 suka, tanpa komentar, simpan, atau bagikan. Carousel besok (Sen 14 Des 19.00): produk Kalender Akademik, kait B.",
+  "angka": {
+    "pengikut": 10,
+    "pengikut_kemarin": 10,
+    "jangkauan_7hari": 27,
+    "jangkauan_7hari_sebelumnya": null,
+    "interaksi_7hari": 2,
+    "median_jangkauan_14hari": 5
+  },
+  "jangkauan_harian": [
+    {
+      "tanggal": "2026-11-29",
+      "jangkauan_baru": 24
+    },
+    {
+      "tanggal": "2026-11-30",
+      "jangkauan_baru": 211
+    },
+    {
+      "tanggal": "2026-12-01",
+      "jangkauan_baru": 37
+    },
+    {
+      "tanggal": "2026-12-02",
+      "jangkauan_baru": 34
+    },
+    {
+      "tanggal": "2026-12-03",
+      "jangkauan_baru": 1
+    },
+    {
+      "tanggal": "2026-12-04",
+      "jangkauan_baru": 6
+    },
+    {
+      "tanggal": "2026-12-05",
+      "jangkauan_baru": 17
+    },
+    {
+      "tanggal": "2026-12-06",
+      "jangkauan_baru": 12
+    },
+    {
+      "tanggal": "2026-12-07",
+      "jangkauan_baru": 8
+    },
+    {
+      "tanggal": "2026-12-08",
+      "jangkauan_baru": 10
+    },
+    {
+      "tanggal": "2026-12-09",
+      "jangkauan_baru": 3
+    },
+    {
+      "tanggal": "2026-12-10",
+      "jangkauan_baru": 4
+    },
+    {
+      "tanggal": "2026-12-11",
+      "jangkauan_baru": 7
+    },
+    {
+      "tanggal": "2026-12-12",
+      "jangkauan_baru": 7
+    }
+  ],
+  "postingan": [
+    {
+      "permalink": "https://www.instagram.com/p/DgmzhEEm2vM/",
+      "judul": "Rapor: tim Nyicil atau Kebut",
+      "jenis": "carousel",
+      "tayang": "2026-12-06T19:00:00+07:00",
+      "jangkauan": 5,
+      "tayangan": 14,
+      "suka": 0,
+      "komentar": 0,
+      "simpan": 0,
+      "bagikan": 0,
+      "status": "biasa",
+      "alasan": "Momen, kait F: jangkauan 5 (1x median), tanpa interaksi.",
+      "gaya": "tren",
+      "kait": "F",
+      "kode_naskah": null,
+      "jenis_reels": null,
+      "skor": 5
+    },
+    {
+      "permalink": "https://www.instagram.com/p/DgpYTgNlm5f/",
+      "judul": "POV: Senin pagi operator sekolah",
+      "jenis": "carousel",
+      "tayang": "2026-12-07T19:00:00+07:00",
+      "jangkauan": 4,
+      "tayangan": 11,
+      "suka": 0,
+      "komentar": 0,
+      "simpan": 0,
+      "bagikan": 0,
+      "status": "biasa",
+      "alasan": "Relatable, kait D: jangkauan 4 (0,8x median), tanpa interaksi; sebaran hanya ke pengikut.",
+      "gaya": "relatable",
+      "kait": "D",
+      "kode_naskah": null,
+      "jenis_reels": null,
+      "skor": 4
+    },
+    {
+      "permalink": "https://www.instagram.com/p/Dgr9HRtoIEU/",
+      "judul": "Bendahara tutup buku akhir tahun",
+      "jenis": "carousel",
+      "tayang": "2026-12-08T19:00:00+07:00",
+      "jangkauan": 6,
+      "tayangan": 14,
+      "suka": 1,
+      "komentar": 0,
+      "simpan": 0,
+      "bagikan": 0,
+      "status": "biasa",
+      "alasan": "Layak simpan, kait A: jangkauan 6 (1,2x median), 1 suka; tertinggi pekan ini, belum ada simpan.",
+      "gaya": "layak-simpan",
+      "kait": "A",
+      "kode_naskah": null,
+      "jenis_reels": null,
+      "skor": 8
+    },
+    {
+      "permalink": "https://www.instagram.com/p/Dguh5pPG8Vq/",
+      "judul": "Menurut kamu, siapa paling susah libur?",
+      "jenis": "carousel",
+      "tayang": "2026-12-09T19:00:00+07:00",
+      "jangkauan": 4,
+      "tayangan": 6,
+      "suka": 0,
+      "komentar": 0,
+      "simpan": 0,
+      "bagikan": 0,
+      "status": "biasa",
+      "alasan": "Relatable, kait B: jangkauan 4 (0,8x median), tanpa interaksi; ajakan tidak dijawab.",
+      "gaya": "relatable",
+      "kait": "B",
+      "kode_naskah": null,
+      "jenis_reels": null,
+      "skor": 4
+    },
+    {
+      "permalink": "https://www.instagram.com/p/DgxGtMglvZm/",
+      "judul": "Kepala sekolah, nilai sudah masuk semua?",
+      "jenis": "carousel",
+      "tayang": "2026-12-10T19:00:00+07:00",
+      "jangkauan": 5,
+      "tayangan": 11,
+      "suka": 1,
+      "komentar": 0,
+      "simpan": 0,
+      "bagikan": 0,
+      "status": "biasa",
+      "alasan": "Produk, kait A: jangkauan 5 (1x median), 1 suka.",
+      "gaya": "produk",
+      "kait": "A",
+      "kode_naskah": null,
+      "jenis_reels": null,
+      "skor": 7
+    },
+    {
+      "permalink": "https://www.instagram.com/p/DgzrfLuFQBD/",
+      "judul": "Kesalahan sebelum libur semester",
+      "jenis": "carousel",
+      "tayang": "2026-12-11T19:00:00+07:00",
+      "jangkauan": 3,
+      "tayangan": 3,
+      "suka": 0,
+      "komentar": 0,
+      "simpan": 0,
+      "bagikan": 0,
+      "status": "tidak_efektif",
+      "alasan": "Layak simpan, kait C: jangkauan 3 (0,6x median), tanpa interaksi; umur 20 jam, nilai awal biasanya naik 1-2 orang.",
+      "gaya": "layak-simpan",
+      "kait": "C",
+      "kode_naskah": null,
+      "jenis_reels": null,
+      "skor": 3
+    }
+  ],
+  "perbandingan_gaya": [
+    {
+      "gaya": "layak-simpan",
+      "jumlah": 2,
+      "median_skor": 5.5,
+      "median_jangkauan": 4.5,
+      "catatan": "Bendahara 8, kesalahan libur 3; belum ada simpan."
+    },
+    {
+      "gaya": "produk",
+      "jumlah": 1,
+      "median_skor": 7,
+      "median_jangkauan": 5,
+      "catatan": "Pantau Nilai 5; satu data."
+    },
+    {
+      "gaya": "relatable",
+      "jumlah": 2,
+      "median_skor": 4,
+      "median_jangkauan": 4,
+      "catatan": "POV operator 4, polling libur 4; terendah lagi."
+    },
+    {
+      "gaya": "tren",
+      "jumlah": 1,
+      "median_skor": 5,
+      "median_jangkauan": 5,
+      "catatan": "Nyicil/Kebut 5; satu data."
+    },
+    {
+      "gaya": "manusia",
+      "jumlah": 1,
+      "median_skor": 195,
+      "median_jangkauan": 189,
+      "catatan": "Reels tim 29 Nov (di luar 7 hari); belum ada reels manusia baru."
+    }
+  ],
+  "pelajaran": [
+    "Semua jenis carousel berjangkauan 3-6; selisih antarjenis 1-2 orang, belum ada jenis unggul.",
+    "Relatable tetap terendah (median 4) dan ajakan komentar tidak dijawab siapa pun; sebaran dibatasi 10 pengikut.",
+    "Reels tim 29 Nov (189) tetap satu-satunya yang menembus; carousel hanya menjangkau pengikut."
+  ],
+  "revisi": [
+    "Kait B (Menurut kamu) dengan pilihan A-D, beda dari kemarin (D).",
+    "Jenis produk (terakhir 10 Des) dengan fitur belum dipakai: Kalender Akademik.",
+    "Ajakan komentar satu huruf (A/B/C/D) dan tandai yang mengatur jadwal."
+  ],
+  "konten_besok": [
+    {
+      "waktu": "2026-12-14T19:00:00+07:00",
+      "jenis": "carousel",
+      "judul": "Menurut Kamu, Apa yang Paling Sering Bentrok?",
+      "kait": "B",
+      "alasan": "Produk Kalender Akademik belum pernah dibahas; musim penyusunan kalender semester baru; kait B tidak sama dengan kemarin (D)."
+    }
+  ],
+  "butuh_bantuan": [
+    "Unggah reels naskah RM-01/RM-02 dari tim; belum ada reels manusia baru sejak 29 Nov dan itu satu-satunya yang menembus.",
+    "Bagikan carousel ke 3-5 grup WA guru/kepala sekolah lewat tombol Bagikan Instagram; tanpa sebaran manual carousel hanya menjangkau 10 pengikut.",
+    "Pertimbangkan promosi berbayar kecil untuk carousel terbaik; organik sulit menembus akun 10 pengikut."
+  ],
+  "eksperimen": {
+    "nama": "Minggu 5 (12-19 Des): bagikan manual + layak simpan berformat jadwal",
+    "hipotesis": "Carousel layak simpan berformat jadwal untuk momen yang dihadapi semua wali kelas mendapat simpan pertama, dan median jangkauan naik ke 7 bila tim membagikan ke grup WA.",
+    "status": "berjalan",
+    "hasil": "Hari ke-1; carousel 13 Des belum tayang. Dinilai Sabtu 19 Des."
+  }
+}
