@@ -1,12 +1,33 @@
 {
-  "diambil": "2026-12-12T15:14:57+07:00",
+  "diambil": "2026-12-13T13:27:22+07:00",
   "akun": "akadiva.app",
   "pengikut": 10,
   "mengikuti": 21,
-  "jumlah_postingan": 40,
+  "jumlah_postingan": 41,
   "izin_insights": true,
   "catatan": "",
   "media": [
+    {
+      "id": "18119360546581850",
+      "media_type": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "permalink": "https://www.instagram.com/p/Dg2QSOhoDmH/",
+      "timestamp": "2026-12-12T12:00:42+0000",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption_awal": "Libur semester guru dan tendik: kamu Tim Rebahan atau Tim Beres-beres?",
+      "panjang_caption": 502,
+      "insights": {
+        "reach": 2,
+        "views": 3,
+        "likes": 0,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "tingkat_interaksi_persen": 0
+      }
+    },
     {
       "id": "18123849680051554",
       "media_type": "CAROUSEL_ALBUM",
@@ -19,7 +40,7 @@
       "panjang_caption": 615,
       "insights": {
         "reach": 3,
-        "views": 3,
+        "views": 4,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -1468,7 +1489,7 @@
       "panjang_caption": 400,
       "insights": {
         "reach": 303,
-        "views": 528,
+        "views": 529,
         "likes": 7,
         "comments": 0,
         "saved": 0,
