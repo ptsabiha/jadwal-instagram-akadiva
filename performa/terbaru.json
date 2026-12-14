@@ -1,12 +1,33 @@
 {
-  "diambil": "2026-12-13T13:27:22+07:00",
+  "diambil": "2026-12-14T13:29:19+07:00",
   "akun": "akadiva.app",
   "pengikut": 10,
   "mengikuti": 21,
-  "jumlah_postingan": 41,
+  "jumlah_postingan": 42,
   "izin_insights": true,
   "catatan": "",
   "media": [
+    {
+      "id": "18210706708373418",
+      "media_type": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "permalink": "https://www.instagram.com/p/Dg41E3Xlcmh/",
+      "timestamp": "2026-12-13T12:00:41+0000",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption_awal": "Administrasi sekolah H-1 pembagian rapor: jadwal jam demi jam supaya semuanya siap sebelum wali murid datang.",
+      "panjang_caption": 569,
+      "insights": {
+        "reach": 2,
+        "views": 2,
+        "likes": 0,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "tingkat_interaksi_persen": 0
+      }
+    },
     {
       "id": "18119360546581850",
       "media_type": "CAROUSEL_ALBUM",
@@ -19,7 +40,7 @@
       "panjang_caption": 502,
       "insights": {
         "reach": 2,
-        "views": 3,
+        "views": 4,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -39,8 +60,8 @@
       "caption_awal": "Administrasi sekolah menjelang libur semester: 5 kesalahan yang sering terjadi sebelum bapak ibu libur.",
       "panjang_caption": 615,
       "insights": {
-        "reach": 3,
-        "views": 4,
+        "reach": 4,
+        "views": 5,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -61,13 +82,13 @@
       "panjang_caption": 567,
       "insights": {
         "reach": 5,
-        "views": 11,
+        "views": 12,
         "likes": 1,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "total_interactions": 1,
-        "tingkat_interaksi_persen": 20
+        "total_interactions": 0,
+        "tingkat_interaksi_persen": 0
       }
     },
     {
@@ -81,8 +102,8 @@
       "caption_awal": "Libur semester guru dan tendik: menurut kamu, siapa yang paling susah lepas dari kerjaan?",
       "panjang_caption": 472,
       "insights": {
-        "reach": 4,
-        "views": 6,
+        "reach": 5,
+        "views": 8,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -144,14 +165,13 @@
       "caption_awal": "Jadwal nyicil nilai rapor: 14 hari menuju pembagian rapor, dari susulan sampai nilai dikunci.",
       "panjang_caption": 581,
       "insights": {
-        "reach": 5,
+        "reach": 0,
         "views": 14,
         "likes": 0,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "total_interactions": 0,
-        "tingkat_interaksi_persen": 0
+        "total_interactions": 0
       }
     },
     {
@@ -165,7 +185,7 @@
       "caption_awal": "Catatan wali kelas di rapor: 9 contoh kalimat siap salin untuk siswa rajin, perlu dorongan, dan pendiam.",
       "panjang_caption": 597,
       "insights": {
-        "reach": 5,
+        "reach": 6,
         "views": 12,
         "likes": 0,
         "comments": 0,
@@ -564,14 +584,13 @@
       "caption_awal": "Sebelum datang ke sekolah, calon orang tua biasanya mengintip lewat HP: profil terisi atau tidak, kegiatan terbaru ada a",
       "panjang_caption": 647,
       "insights": {
-        "reach": 4,
-        "views": 6,
+        "reach": 0,
+        "views": 0,
         "likes": 0,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "total_interactions": 0,
-        "tingkat_interaksi_persen": 0
+        "total_interactions": 0
       }
     },
     {
@@ -585,14 +604,13 @@
       "caption_awal": "Tenaga kependidikan bukan sekadar pelengkap yang mengurus berkas. Mereka mitra guru.",
       "panjang_caption": 322,
       "insights": {
-        "reach": 10,
+        "reach": 0,
         "views": 10,
         "likes": 0,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "total_interactions": 0,
-        "tingkat_interaksi_persen": 0
+        "total_interactions": 0
       }
     },
     {
@@ -985,7 +1003,7 @@
       "panjang_caption": 727,
       "insights": {
         "reach": 4,
-        "views": 6,
+        "views": 0,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -1236,14 +1254,13 @@
       "caption_awal": "Kalender meja guru dan tendik sampai akhir semester ganjil, kalau dilingkari pakai spidol:",
       "panjang_caption": 1181,
       "insights": {
-        "reach": 8,
+        "reach": 0,
         "views": 30,
         "likes": 1,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "total_interactions": 1,
-        "tingkat_interaksi_persen": 12.5
+        "total_interactions": 1
       }
     },
     {
@@ -1278,14 +1295,13 @@
       "caption_awal": "Mulai tahun ajaran 2027/2028, siswa direncanakan tidak lagi otomatis naik kelas.",
       "panjang_caption": 1519,
       "insights": {
-        "reach": 7,
+        "reach": 0,
         "views": 17,
         "likes": 0,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "total_interactions": 0,
-        "tingkat_interaksi_persen": 0
+        "total_interactions": 0
       }
     },
     {
@@ -1299,14 +1315,13 @@
       "caption_awal": "Bel istirahat bunyi. Di ruang guru, setiap orang ternyata punya kartu pegawainya sendiri.",
       "panjang_caption": 1057,
       "insights": {
-        "reach": 12,
+        "reach": 0,
         "views": 27,
         "likes": 1,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "total_interactions": 1,
-        "tingkat_interaksi_persen": 8.33
+        "total_interactions": 1
       }
     },
     {
