@@ -1,12 +1,32 @@
 {
-  "diambil": "2026-12-14T13:29:19+07:00",
+  "diambil": "2026-12-15T19:42:06+07:00",
   "akun": "akadiva.app",
   "pengikut": 10,
   "mengikuti": 21,
-  "jumlah_postingan": 42,
+  "jumlah_postingan": 43,
   "izin_insights": true,
   "catatan": "",
   "media": [
+    {
+      "id": "18039516710671298",
+      "media_type": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "permalink": "https://www.instagram.com/p/Dg7Z4PlkUgT/",
+      "timestamp": "2026-12-14T12:00:45+0000",
+      "like_count": 0,
+      "comments_count": 0,
+      "caption_awal": "Kalender akademik sekolah: kegiatan apa yang paling sering bentrok di tempatmu?",
+      "panjang_caption": 550,
+      "insights": {
+        "reach": 0,
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0
+      }
+    },
     {
       "id": "18210706708373418",
       "media_type": "CAROUSEL_ALBUM",
@@ -87,8 +107,8 @@
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "total_interactions": 0,
-        "tingkat_interaksi_persen": 0
+        "total_interactions": 1,
+        "tingkat_interaksi_persen": 20
       }
     },
     {
@@ -165,13 +185,14 @@
       "caption_awal": "Jadwal nyicil nilai rapor: 14 hari menuju pembagian rapor, dari susulan sampai nilai dikunci.",
       "panjang_caption": 581,
       "insights": {
-        "reach": 0,
+        "reach": 5,
         "views": 14,
         "likes": 0,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "total_interactions": 0
+        "total_interactions": 0,
+        "tingkat_interaksi_persen": 0
       }
     },
     {
@@ -185,7 +206,7 @@
       "caption_awal": "Catatan wali kelas di rapor: 9 contoh kalimat siap salin untuk siswa rajin, perlu dorongan, dan pendiam.",
       "panjang_caption": 597,
       "insights": {
-        "reach": 6,
+        "reach": 7,
         "views": 12,
         "likes": 0,
         "comments": 0,
@@ -206,14 +227,14 @@
       "caption_awal": "Izin siswa lewat chat pribadi wali kelas: ini 3 akibatnya di rekap absen.",
       "panjang_caption": 541,
       "insights": {
-        "reach": 6,
+        "reach": 7,
         "views": 12,
         "likes": 1,
         "comments": 0,
         "saved": 0,
         "shares": 0,
         "total_interactions": 1,
-        "tingkat_interaksi_persen": 16.67
+        "tingkat_interaksi_persen": 14.29
       }
     },
     {
@@ -584,13 +605,14 @@
       "caption_awal": "Sebelum datang ke sekolah, calon orang tua biasanya mengintip lewat HP: profil terisi atau tidak, kegiatan terbaru ada a",
       "panjang_caption": 647,
       "insights": {
-        "reach": 0,
-        "views": 0,
+        "reach": 4,
+        "views": 6,
         "likes": 0,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "total_interactions": 0
+        "total_interactions": 0,
+        "tingkat_interaksi_persen": 0
       }
     },
     {
@@ -604,13 +626,14 @@
       "caption_awal": "Tenaga kependidikan bukan sekadar pelengkap yang mengurus berkas. Mereka mitra guru.",
       "panjang_caption": 322,
       "insights": {
-        "reach": 0,
+        "reach": 10,
         "views": 10,
         "likes": 0,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "total_interactions": 0
+        "total_interactions": 0,
+        "tingkat_interaksi_persen": 0
       }
     },
     {
@@ -1003,7 +1026,7 @@
       "panjang_caption": 727,
       "insights": {
         "reach": 4,
-        "views": 0,
+        "views": 6,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -1254,13 +1277,14 @@
       "caption_awal": "Kalender meja guru dan tendik sampai akhir semester ganjil, kalau dilingkari pakai spidol:",
       "panjang_caption": 1181,
       "insights": {
-        "reach": 0,
+        "reach": 8,
         "views": 30,
         "likes": 1,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "total_interactions": 1
+        "total_interactions": 1,
+        "tingkat_interaksi_persen": 12.5
       }
     },
     {
@@ -1295,13 +1319,14 @@
       "caption_awal": "Mulai tahun ajaran 2027/2028, siswa direncanakan tidak lagi otomatis naik kelas.",
       "panjang_caption": 1519,
       "insights": {
-        "reach": 0,
+        "reach": 7,
         "views": 17,
         "likes": 0,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "total_interactions": 0
+        "total_interactions": 0,
+        "tingkat_interaksi_persen": 0
       }
     },
     {
@@ -1315,13 +1340,14 @@
       "caption_awal": "Bel istirahat bunyi. Di ruang guru, setiap orang ternyata punya kartu pegawainya sendiri.",
       "panjang_caption": 1057,
       "insights": {
-        "reach": 0,
+        "reach": 12,
         "views": 27,
         "likes": 1,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "total_interactions": 1
+        "total_interactions": 1,
+        "tingkat_interaksi_persen": 8.33
       }
     },
     {
