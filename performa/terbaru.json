@@ -1,5 +1,5 @@
 {
-  "diambil": "2026-12-18T03:36:25+07:00",
+  "diambil": "2026-12-19T03:33:39+07:00",
   "akun": "akadiva.app",
   "pengikut": 10,
   "mengikuti": 21,
@@ -18,8 +18,8 @@
       "caption_awal": "Kalender akademik sekolah: kegiatan apa yang paling sering bentrok di tempatmu?",
       "panjang_caption": 550,
       "insights": {
-        "reach": 3,
-        "views": 10,
+        "reach": 4,
+        "views": 12,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -39,8 +39,8 @@
       "caption_awal": "Administrasi sekolah H-1 pembagian rapor: jadwal jam demi jam supaya semuanya siap sebelum wali murid datang.",
       "panjang_caption": 569,
       "insights": {
-        "reach": 3,
-        "views": 11,
+        "reach": 4,
+        "views": 13,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -81,8 +81,8 @@
       "caption_awal": "Administrasi sekolah menjelang libur semester: 5 kesalahan yang sering terjadi sebelum bapak ibu libur.",
       "panjang_caption": 615,
       "insights": {
-        "reach": 4,
-        "views": 5,
+        "reach": 5,
+        "views": 7,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -103,7 +103,7 @@
       "panjang_caption": 567,
       "insights": {
         "reach": 6,
-        "views": 14,
+        "views": 15,
         "likes": 1,
         "comments": 0,
         "saved": 0,
@@ -124,7 +124,7 @@
       "panjang_caption": 472,
       "insights": {
         "reach": 5,
-        "views": 8,
+        "views": 12,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -144,14 +144,14 @@
       "caption_awal": "Tutup buku akhir tahun sekolah: 6 hal yang perlu dicek bendahara sebelum libur dan sebelum rapat pengurus.",
       "panjang_caption": 615,
       "insights": {
-        "reach": 6,
-        "views": 14,
+        "reach": 7,
+        "views": 17,
         "likes": 1,
         "comments": 0,
         "saved": 0,
         "shares": 0,
         "total_interactions": 1,
-        "tingkat_interaksi_persen": 16.67
+        "tingkat_interaksi_persen": 14.29
       }
     },
     {
@@ -355,7 +355,7 @@
       "panjang_caption": 669,
       "insights": {
         "reach": 191,
-        "views": 228,
+        "views": 229,
         "likes": 6,
         "comments": 0,
         "saved": 0,
@@ -397,7 +397,7 @@
       "panjang_caption": 331,
       "insights": {
         "reach": 12,
-        "views": 18,
+        "views": 19,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -417,8 +417,8 @@
       "caption_awal": "Supervisi kelas yang baik membina guru, bukan mencari kesalahan.",
       "panjang_caption": 336,
       "insights": {
-        "reach": 19,
-        "views": 19,
+        "reach": 20,
+        "views": 20,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -459,8 +459,8 @@
       "caption_awal": "Sekolah dikenal bukan karena spanduk besar, tapi karena cerita yang baik.",
       "panjang_caption": 368,
       "insights": {
-        "reach": 5,
-        "views": 6,
+        "reach": 6,
+        "views": 7,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -501,14 +501,14 @@
       "caption_awal": "Guru tidak kewalahan bukan karena kerja lebih lama, tapi karena pembagian yang tepat.",
       "panjang_caption": 330,
       "insights": {
-        "reach": 15,
-        "views": 21,
+        "reach": 16,
+        "views": 22,
         "likes": 1,
         "comments": 0,
         "saved": 0,
         "shares": 0,
         "total_interactions": 1,
-        "tingkat_interaksi_persen": 6.67
+        "tingkat_interaksi_persen": 6.25
       }
     },
     {
@@ -543,8 +543,8 @@
       "caption_awal": "Mutu sekolah bukan soal gedung megah, tapi soal kebiasaan.",
       "panjang_caption": 340,
       "insights": {
-        "reach": 11,
-        "views": 10,
+        "reach": 12,
+        "views": 11,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -586,7 +586,7 @@
       "panjang_caption": 414,
       "insights": {
         "reach": 8,
-        "views": 10,
+        "views": 11,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -628,7 +628,7 @@
       "panjang_caption": 322,
       "insights": {
         "reach": 10,
-        "views": 10,
+        "views": 11,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -669,8 +669,8 @@
       "caption_awal": "Evaluasi akhir semester yang berguna bukan cuma melihat nilai, tapi berujung pada tindakan.",
       "panjang_caption": 357,
       "insights": {
-        "reach": 9,
-        "views": 9,
+        "reach": 10,
+        "views": 10,
         "likes": 0,
         "comments": 0,
         "saved": 0,
@@ -711,7 +711,7 @@
       "caption_awal": "Media sosial sekolah yang dilirik bukan yang posting tiap jam, tapi yang konsisten.",
       "panjang_caption": 347,
       "insights": {
-        "reach": 4,
+        "reach": 5,
         "views": 8,
         "likes": 0,
         "comments": 0,
@@ -1216,7 +1216,7 @@
       "panjang_caption": 806,
       "insights": {
         "reach": 104,
-        "views": 119,
+        "views": 120,
         "likes": 6,
         "comments": 0,
         "saved": 0,
@@ -1363,7 +1363,7 @@
       "panjang_caption": 44,
       "insights": {
         "reach": 9,
-        "views": 26,
+        "views": 27,
         "likes": 3,
         "comments": 0,
         "saved": 0,
@@ -1384,7 +1384,7 @@
       "panjang_caption": 52,
       "insights": {
         "reach": 126,
-        "views": 155,
+        "views": 156,
         "likes": 6,
         "comments": 0,
         "saved": 0,
@@ -1426,7 +1426,7 @@
       "panjang_caption": 407,
       "insights": {
         "reach": 151,
-        "views": 247,
+        "views": 249,
         "likes": 8,
         "comments": 0,
         "saved": 1,
@@ -1447,7 +1447,7 @@
       "panjang_caption": 969,
       "insights": {
         "reach": 33,
-        "views": 107,
+        "views": 108,
         "likes": 3,
         "comments": 0,
         "saved": 1,
@@ -1468,7 +1468,7 @@
       "panjang_caption": 998,
       "insights": {
         "reach": 24,
-        "views": 78,
+        "views": 79,
         "likes": 4,
         "comments": 0,
         "saved": 1,
@@ -1489,7 +1489,7 @@
       "panjang_caption": 500,
       "insights": {
         "reach": 221,
-        "views": 309,
+        "views": 310,
         "likes": 9,
         "comments": 0,
         "saved": 1,
@@ -1510,7 +1510,7 @@
       "panjang_caption": 487,
       "insights": {
         "reach": 30,
-        "views": 59,
+        "views": 60,
         "likes": 3,
         "comments": 0,
         "saved": 0,
@@ -1530,14 +1530,14 @@
       "caption_awal": "Kenalan dengan Akadiva 👋",
       "panjang_caption": 400,
       "insights": {
-        "reach": 303,
-        "views": 529,
+        "reach": 305,
+        "views": 532,
         "likes": 7,
         "comments": 0,
         "saved": 0,
         "shares": 1,
         "total_interactions": 8,
-        "tingkat_interaksi_persen": 2.64
+        "tingkat_interaksi_persen": 2.62
       }
     }
   ]
