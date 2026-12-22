@@ -1,5 +1,5 @@
 {
-  "diambil": "2026-12-22T06:04:00+07:00",
+  "diambil": "2026-12-23T04:31:47+07:00",
   "akun": "akadiva.app",
   "pengikut": 10,
   "mengikuti": 21,
@@ -1530,14 +1530,14 @@
       "caption_awal": "Kenalan dengan Akadiva 👋",
       "panjang_caption": 400,
       "insights": {
-        "reach": 305,
-        "views": 535,
+        "reach": 306,
+        "views": 536,
         "likes": 7,
         "comments": 0,
         "saved": 0,
         "shares": 1,
         "total_interactions": 8,
-        "tingkat_interaksi_persen": 2.62
+        "tingkat_interaksi_persen": 2.61
       }
     }
   ]
