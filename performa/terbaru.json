@@ -1,5 +1,5 @@
 {
-  "diambil": "2026-12-25T04:20:09+07:00",
+  "diambil": "2026-12-26T04:21:24+07:00",
   "akun": "akadiva.app",
   "pengikut": 10,
   "mengikuti": 21,
@@ -391,19 +391,19 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DgRxqIQBlnT/",
       "timestamp": "2026-11-28T08:01:03+0000",
-      "like_count": 0,
+      "like_count": 1,
       "comments_count": 0,
       "caption_awal": "Kontrak guru bukan sekadar tanda tangan di atas kertas.",
       "panjang_caption": 331,
       "insights": {
-        "reach": 12,
-        "views": 19,
-        "likes": 0,
+        "reach": 13,
+        "views": 20,
+        "likes": 1,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "total_interactions": 0,
-        "tingkat_interaksi_persen": 0
+        "total_interactions": 1,
+        "tingkat_interaksi_persen": 7.69
       }
     },
     {
